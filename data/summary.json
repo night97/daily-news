@@ -1,9 +1,9 @@
 {
   "date": {
-    "date": "2026-12-11",
-    "display": "2026年12月11日星期五"
+    "date": "2026-12-12",
+    "display": "2026年12月12日星期六"
   },
-  "overall": "今日日报共收录 46 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
+  "overall": "今日日报共收录 34 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
   "categories": [
     {
       "id": "ai",
@@ -11,9 +11,9 @@
       "icon": "🤖",
       "summary": "人工智能领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "10th Intl. Conf. on Natural Language Processing and Information Retrieval Tickets, Friday, December 11-Sunday, December 13 • 10 AM-6 PM | Eventbrite",
-        "Bonus 2 | AI Red Teaming Explained — How Hackers Test LLMs for Prompt Injection",
-        "ChatGPT apaga conversas? Sim, até 30 dias depois de excluir"
+        "Best of Product Hunt: December 12, 2026 | Product Hunt",
+        "AI Is Changing Work! 🤖 Empower Employees in the AI Age | Salesforce Trailhead #salesforce #trailhead",
+        "NeurIPS When Call-Level Attribution Fails in Iterative LLM Workflows: Representation, Calibration, and Non-Singleton Repairs"
       ]
     },
     {
@@ -22,20 +22,18 @@
       "icon": "🔬",
       "summary": "科技前沿领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "【#佈局者】IBM 量子電腦5 分鐘能算10²⁵ 年！ #量子 ... - Facebook",
-        "密码学变革，正在席卷芯片行业-虎嗅网",
-        "科创板晚报|DeepSeek计划明年2月初前提交IPO文件 沐曦股份拟1亿元-2亿元回购"
+        "量子计算_最新动态_量子计算介绍_亿欧网",
+        "WIC每周全球创新观察｜全球创新竞争日益体现为系统能力建设",
+        "一年四轮融资近10亿，这家中性原子量子公司具备超千比特规模整机交付能力丨36氪首发-36氪"
       ]
     },
     {
       "id": "business",
       "name": "商业动态",
       "icon": "💼",
-      "summary": "商业动态领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "商业动态领域今日共有 1 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "果然留着电动车是对的！NaNa说美股(2026.12.10)",
-        "企业服务产业研究_企业服务行业数据_产业知识平台-亿欧网",
-        "消费生活产业研究_消费生活行业数据_产业知识平台-亿欧网"
+        "東大阪市文化創造館 | 2026年12月"
       ]
     },
     {
@@ -44,20 +42,18 @@
       "icon": "⛓️",
       "summary": "Web3领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "AI正在揭開密碼學的真相 | 鉅亨網",
-        "转换 ZIL 到 MDL | Zilliqa 兑换 摩尔多瓦列伊 转换器 | 欧易",
-        "果然留着电动车是对的！NaNa说美股(2026.12.10)"
+        "蚁穴｜Web3 | 加密世界优质内容分享",
+        "什么是第五城Vcity？文化元宇宙科技创新布局与成果解析",
+        "第五城VCITY是什么？一文读懂其科技创新布局与文化数字化实践"
       ]
     },
     {
       "id": "health",
       "name": "医疗健康",
       "icon": "🏥",
-      "summary": "医疗健康领域今日共有 6 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "医疗健康领域今日共有 1 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "超入門CSVセミナー (2026年12月10日 開催) - セミナー・研修 | tech-seminar.jp",
-        "第15回北里大学医学部附属新世紀医療開発センターシンポジウム（12/11開催） | 北里大学医学部",
-        "纳米材料与器件创新发展国际大会2026 - Events Search - Meeting and Exhibitions Hong Kong (MEHK)"
+        "東大阪市文化創造館 | 2026年12月"
       ]
     },
     {
@@ -66,9 +62,9 @@
       "icon": "🌱",
       "summary": "绿色能源领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "經濟部產業發展署產業永續發展整合資訊網 - nat.gov.tw",
-        "AI淨零／企業綠電採購量10年估增至近9倍 每度價格約5.6至6元 | 產經 | 中央社 CNA",
-        "IPCC on Facebook: \"IPCC邀请专家参与《二氧化碳移除技术、碳捕获利用与封存方法学报告》草案的评审工作。草案的专家评审期为2026年11月2日至12月20日。 有意担任专家评审员并对初稿提出意见的专家，可于2026年12…\""
+        "从中央经济工作会议看2027年经济工作如何发力 - 生态中国网",
+        "復星國際榮獲TVB頒發的環境、社會及管治大獎之特別嘉許獎",
+        "恒基地產與滙豐及興業銀行香港分行簽訂綠色融資 為Central Yards引入氫能及電池儲能系統 - About HSBC | HSBC Hong Kong"
       ]
     }
   ]
