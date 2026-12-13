@@ -1,9 +1,9 @@
 {
   "date": {
-    "date": "2026-12-12",
-    "display": "2026年12月12日星期六"
+    "date": "2026-12-13",
+    "display": "2026年12月13日星期日"
   },
-  "overall": "今日日报共收录 34 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
+  "overall": "今日日报共收录 36 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
   "categories": [
     {
       "id": "ai",
@@ -11,9 +11,9 @@
       "icon": "🤖",
       "summary": "人工智能领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "Best of Product Hunt: December 12, 2026 | Product Hunt",
-        "AI Is Changing Work! 🤖 Empower Employees in the AI Age | Salesforce Trailhead #salesforce #trailhead",
-        "NeurIPS When Call-Level Attribution Fails in Iterative LLM Workflows: Representation, Calibration, and Non-Singleton Repairs"
+        "ANTON-SIFTA/Documents/ISSUE_BRIEF_CHINA_EMBODIED_AI_VS_SIFTA_2026-12-13.md at main · antonpictures/ANTON-SIFTA · GitHub",
+        "AI Agent Tools, MCP & Memory 🧰 | Model Context Protocol, Tool Design and Agent Memory",
+        "A $5 CHIP turned 2 8GB NVIDIA GPUs into 160GB"
       ]
     },
     {
@@ -22,49 +22,51 @@
       "icon": "🔬",
       "summary": "科技前沿领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "量子计算_最新动态_量子计算介绍_亿欧网",
-        "WIC每周全球创新观察｜全球创新竞争日益体现为系统能力建设",
-        "一年四轮融资近10亿，这家中性原子量子公司具备超千比特规模整机交付能力丨36氪首发-36氪"
+        "周末重点速递| 券商：重磅会议强调科技创新，股市底部形成；潘建伟 ...",
+        "金融賦能量子科技發展論壇在合肥舉行",
+        "中國特色社會主義中華民族偉大復興 - Facebook"
       ]
     },
     {
       "id": "business",
       "name": "商业动态",
       "icon": "💼",
-      "summary": "商业动态领域今日共有 1 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "商业动态领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "東大阪市文化創造館 | 2026年12月"
+        "投融资 - HRTechChina.com - 向上的力量！",
+        "财经要闻频道,今日要闻，炒股消息，股市重大消息-证券时报要闻栏目",
+        "AI早报：从信息过载到知识体系构建指南 - CSDN"
       ]
     },
     {
       "id": "web3",
       "name": "Web3",
       "icon": "⛓️",
-      "summary": "Web3领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "Web3领域今日共有 2 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "蚁穴｜Web3 | 加密世界优质内容分享",
-        "什么是第五城Vcity？文化元宇宙科技创新布局与成果解析",
-        "第五城VCITY是什么？一文读懂其科技创新布局与文化数字化实践"
+        "由布院温泉神楽「月一の奉」2026年12月（竹の中神楽座） - イベコ",
+        "由布院温泉神楽「月一の奉」2026年12月（竹の中神楽座）｜12/13・湯布院"
       ]
     },
     {
       "id": "health",
       "name": "医疗健康",
       "icon": "🏥",
-      "summary": "医疗健康领域今日共有 1 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "医疗健康领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "東大阪市文化創造館 | 2026年12月"
+        "生技醫療|產業新聞|產科國際所【IEK產業情報網】",
+        "最新消息 | GeneOnline",
+        "医药视界－健康报网——健康门户"
       ]
     },
     {
       "id": "green",
       "name": "绿色能源",
       "icon": "🌱",
-      "summary": "绿色能源领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "绿色能源领域今日共有 2 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "从中央经济工作会议看2027年经济工作如何发力 - 生态中国网",
-        "復星國際榮獲TVB頒發的環境、社會及管治大獎之特別嘉許獎",
-        "恒基地產與滙豐及興業銀行香港分行簽訂綠色融資 為Central Yards引入氫能及電池儲能系統 - About HSBC | HSBC Hong Kong"
+        "由布院温泉神楽「月一の奉」2026年12月（竹の中神楽座） - イベコ",
+        "由布院温泉神楽「月一の奉」2026年12月（竹の中神楽座）｜12/13・湯布院"
       ]
     }
   ]
