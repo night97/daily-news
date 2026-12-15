@@ -1,9 +1,9 @@
 {
   "date": {
-    "date": "2026-12-14",
-    "display": "2026年12月14日星期一"
+    "date": "2026-12-15",
+    "display": "2026年12月15日星期二"
   },
-  "overall": "今日日报共收录 34 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
+  "overall": "今日日报共收录 40 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
   "categories": [
     {
       "id": "ai",
@@ -11,18 +11,20 @@
       "icon": "🤖",
       "summary": "人工智能领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "New Claude Certified Architect Professional Exam Tutorial | CCAR-P | What Changed in Dec 2026",
-        "AI Monday 2026 | AI-event in Huizen | SMG",
-        "검색 - IT세상을 바꾸는 힘 지디넷코리아"
+        "Conferences in Colombo, Sri Lanka, 15 December 2026 | IASTEM",
+        "Multi-Agent Systems 🎼 | Workflow Patterns, Supervisors, Handoffs and Orchestration",
+        "The Dreyfus Model of Skill Acquisition in the Age of Generative AI: Assessing Professional Competence Beyond Synthetic Fluency | Rocketproof"
       ]
     },
     {
       "id": "tech",
       "name": "科技前沿",
       "icon": "🔬",
-      "summary": "科技前沿领域今日共有 1 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "科技前沿领域今日共有 7 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "熊本城マラソン2027開催記念 熊本ふっこう応援割を活用した宿泊プラン"
+        "CrossBar 打造前沿可編程後量子安全晶片，正式投入量產 - 經濟日報",
+        "Qualcomm 總裁兼行政總裁Cristiano Amon 將擔任首屆CES Foundry 主題 ...",
+        "What Networking & Cloud leaders are saying · Top Talks"
       ]
     },
     {
@@ -31,9 +33,9 @@
       "icon": "💼",
       "summary": "商业动态领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "新浪财经热点小时报丨2026年12月13日17时_今日实时财经热点速递",
-        "动脉网-全球产业链接平台",
-        "全球财经快讯_东方财富网"
+        "融资_最新动态_融资介绍_亿欧网",
+        "口碑创业网2026最新版v95.39.26 iphone版-2265安卓网",
+        "【两融周报】两融余额周内上升至22267.64亿元 - 新浪财经"
       ]
     },
     {
@@ -42,29 +44,29 @@
       "icon": "⛓️",
       "summary": "Web3领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "第五城vcity是什么？2026年未来价值与前景深度科普",
-        "Latest posts & topics on 區塊鏈 board | Dcard",
-        "ECC加密解密算法详解：原理、实操与踩坑指南 - CSDN"
+        "幣動幣咚 - 區塊鏈頭條",
+        "第五城Vcity科技创新平台是什么？一文读懂其定位、功能与2026新动态",
+        "Latest posts & topics on 區塊鏈 board | Dcard"
       ]
     },
     {
       "id": "health",
       "name": "医疗健康",
       "icon": "🏥",
-      "summary": "医疗健康领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "医疗健康领域今日共有 1 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "2026价值新药创新大会在上海成功召开",
-        "国家药监局宣布适用多项ICH指导原则 - 中国食品药品网",
-        "“AI智药数领新潮”2026美兰湖生物医药产业创新大会举行 - 凤凰网"
+        "イベントカレンダー 2026年12月15日 - 信濃町"
       ]
     },
     {
       "id": "green",
       "name": "绿色能源",
       "icon": "🌱",
-      "summary": "绿色能源领域今日共有 1 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "绿色能源领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "熊本城マラソン2027開催記念 熊本ふっこう応援割を活用した宿泊プラン"
+        "干货| 20家创新气候科技加速营（2026）入营企业信息全览",
+        "一张碳标签，“算”出绿色竞争力 - 碳交易",
+        "关于组织开展2026年北京市绿色低碳先进技术和应用场景征集工作的 ..."
       ]
     }
   ]
