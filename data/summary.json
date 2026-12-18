@@ -1,9 +1,9 @@
 {
   "date": {
-    "date": "2026-12-17",
-    "display": "2026年12月17日星期四"
+    "date": "2026-12-18",
+    "display": "2026年12月18日星期五"
   },
-  "overall": "今日日报共收录 48 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
+  "overall": "今日日报共收录 47 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
   "categories": [
     {
       "id": "ai",
@@ -11,9 +11,9 @@
       "icon": "🤖",
       "summary": "人工智能领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "2027：AI 組織經濟元年，真正的競爭對手可能不再是人類",
-        "芯原推出ZSPAgent，以AI驅動DSP應用開發中的代碼生成與優化",
-        "Titanium来了！谷歌2026年重磅发布网络安全大模型，三层访问体系引爆AI防御革命"
+        "大语言模型LLM 的基本工作原理——从训练数据到模型生成回答",
+        "研討活動 - 資策會產業情報研究所（MIC）",
+        "2026年12月18日星期五 AI 日程：22 个大会、发布与直播｜AI 下一刻"
       ]
     },
     {
@@ -22,20 +22,20 @@
       "icon": "🔬",
       "summary": "科技前沿领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "“2026德勤中国高科技高成长50强及明日之星”揭晓 | 德勤中国",
-        "推進量子通訊產研合作，為智慧城市打造更安全可靠的數字基建   雙方 ...",
-        "ETF - 最新ETF实时滚动快讯，聚合所有ETF相关热门新闻快讯_新浪财经"
+        "2026年12月18日星期五 AI 日程：22 个大会、发布与直播｜AI 下一刻",
+        "Events - HKU Musketeers Foundation Institute of Data Science",
+        "[ACM] 2026 International Academic Conference on Big Data Economy and E-Government Management (GDEIM 2026)_Forthcoming meetings_COLE-PULI CONFERENCE INTERNATIONAL PUBLISHING GROUP LIMITED"
       ]
     },
     {
       "id": "business",
       "name": "商业动态",
       "icon": "💼",
-      "summary": "商业动态领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "商业动态领域今日共有 7 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "企业服务产业研究_企业服务行业数据_产业知识平台-亿欧网",
-        "新浪财经_金融信息服务商",
-        "2026年中国管件行业重点上市企业分析：久立特材、中南文化营收较大[ ..."
+        "德勤这份IPO市场报告，对金融求职有什么参考价值？",
+        "爱合伙创业资讯",
+        "从上市龙头到跨界巨头：具身智能四层梯队背后的三维能力标尺"
       ]
     },
     {
@@ -44,9 +44,9 @@
       "icon": "⛓️",
       "summary": "Web3领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "Crypto Newsroom: Latest Web3 & Blockchain Press Releases",
-        "Vaibhavv Ali - 人物 - IQ.wiki",
-        "佳得樂（Gatorade®）重返巴塞隆拿，成為官方補水合作夥伴 - 經濟日報"
+        "Blockchain Conferences in South Korea – December 2026-2027 | ACA",
+        "Lesson 11: Testnet par Pehla Wallet Lab | Crypto Wallet Practice Testnet | Crypto Learning Lab",
+        "Embodied-SafeWorld：评估具身AI中的以人为本的安全基准"
       ]
     },
     {
@@ -55,9 +55,9 @@
       "icon": "🏥",
       "summary": "医疗健康领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "“2026德勤中国高科技高成长50强及明日之星”揭晓 | 德勤中国",
-        "30家Biotech募资超过前三年总和",
-        "四川医药健康科技创新企业联合专项项目申报通知发布 - 科学网手机版"
+        "大兴生物医药产业基地新添一座大学科技园 - 搜狐",
+        "管丽红，李小英，杨慈清，井长勤",
+        "通知公告"
       ]
     },
     {
@@ -66,9 +66,9 @@
       "icon": "🌱",
       "summary": "绿色能源领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "科谷集团官网 科谷官网 深圳科谷官网",
+        "最新消息- 國立臺灣大學工學院",
         "出海要闻速递 - Podcast - Apple Podcast",
-        "復星國際MSCI ESG評級蟬聯AAA最高等級"
+        "【氫能發展再進一步力爭2027年推出《綠氫標準認證計劃》】 氫能源 ..."
       ]
     }
   ]
