@@ -1,9 +1,9 @@
 {
   "date": {
-    "date": "2026-12-18",
-    "display": "2026年12月18日星期五"
+    "date": "2026-12-19",
+    "display": "2026年12月19日星期六"
   },
-  "overall": "今日日报共收录 47 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
+  "overall": "今日日报共收录 46 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
   "categories": [
     {
       "id": "ai",
@@ -11,9 +11,9 @@
       "icon": "🤖",
       "summary": "人工智能领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "大语言模型LLM 的基本工作原理——从训练数据到模型生成回答",
-        "研討活動 - 資策會產業情報研究所（MIC）",
-        "2026年12月18日星期五 AI 日程：22 个大会、发布与直播｜AI 下一刻"
+        "成大 - 國立成功大學建築學系",
+        "从AI代码生成到工厂协同：MCP、分级安全与实机闭环如何重塑工业 AI Agent ？ - 知乎",
+        "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞 | iThome"
       ]
     },
     {
@@ -22,31 +22,31 @@
       "icon": "🔬",
       "summary": "科技前沿领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "2026年12月18日星期五 AI 日程：22 个大会、发布与直播｜AI 下一刻",
-        "Events - HKU Musketeers Foundation Institute of Data Science",
-        "[ACM] 2026 International Academic Conference on Big Data Economy and E-Government Management (GDEIM 2026)_Forthcoming meetings_COLE-PULI CONFERENCE INTERNATIONAL PUBLISHING GROUP LIMITED"
+        "全球财经快讯_东方财富网",
+        "投资人眼中的2027年：市场告别“AI狂热”",
+        "Off Screen - AI 时代新硬件专题沙龙 - 联谱 Lianpu"
       ]
     },
     {
       "id": "business",
       "name": "商业动态",
       "icon": "💼",
-      "summary": "商业动态领域今日共有 7 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "商业动态领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "德勤这份IPO市场报告，对金融求职有什么参考价值？",
-        "爱合伙创业资讯",
-        "从上市龙头到跨界巨头：具身智能四层梯队背后的三维能力标尺"
+        "经济简报 | 2026年12月18日：美光季度营收创纪录",
+        "优必选的2026：还在追赶后来者，又要应对跨界者-36氪",
+        "从“超级个体”到“超级智体”：AI 时代产业组织的深刻变革 - 搜狐"
       ]
     },
     {
       "id": "web3",
       "name": "Web3",
       "icon": "⛓️",
-      "summary": "Web3领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "Web3领域今日共有 6 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "Blockchain Conferences in South Korea – December 2026-2027 | ACA",
-        "Lesson 11: Testnet par Pehla Wallet Lab | Crypto Wallet Practice Testnet | Crypto Learning Lab",
-        "Embodied-SafeWorld：评估具身AI中的以人为本的安全基准"
+        "12月18日-比特币反弹精准触及压力位，回落行情还会持续吗？",
+        "Here's How Blockchain May Change Digital Marketing",
+        "a16z解讀Stripe邏輯與未來的API，AI如何改變支付和計費？ | 鉅亨網"
       ]
     },
     {
@@ -55,9 +55,9 @@
       "icon": "🏥",
       "summary": "医疗健康领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "大兴生物医药产业基地新添一座大学科技园 - 搜狐",
-        "管丽红，李小英，杨慈清，井长勤",
-        "通知公告"
+        "喝“牛马续命茶”能老得慢？上海交大：咖啡因摄入得越多，表观遗传衰老速度越慢｜时光派会员长寿资讯分享2026/12/17",
+        "医药健闻-美通国际",
+        "希華醫藥完成整合Clearside Biomedical全部核心資產 - PR Newswire"
       ]
     },
     {
@@ -66,9 +66,9 @@
       "icon": "🌱",
       "summary": "绿色能源领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "最新消息- 國立臺灣大學工學院",
-        "出海要闻速递 - Podcast - Apple Podcast",
-        "【氫能發展再進一步力爭2027年推出《綠氫標準認證計劃》】 氫能源 ..."
+        "2026年12月18日星期五 AI 日程：19 个大会、发布与直播｜AI 下一刻",
+        "全天连续运行：绍兴上虞一套系统的土壤恢复账-杭州科得低碳节能科技有限公司",
+        "「OSCAR·开源之书·共读」线下分享交流·上海站·2026-12-19 | 「开源之书 · 共读」"
       ]
     }
   ]
