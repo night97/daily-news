@@ -1,7 +1,7 @@
 {
   "date": {
-    "date": "2026-12-19",
-    "display": "2026年12月19日星期六"
+    "date": "2026-12-20",
+    "display": "2026年12月20日星期日"
   },
   "overall": "今日日报共收录 46 条资讯，覆盖 6 个领域，为你提供各行业最新动态。",
   "categories": [
@@ -11,9 +11,9 @@
       "icon": "🤖",
       "summary": "人工智能领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "成大 - 國立成功大學建築學系",
-        "从AI代码生成到工厂协同：MCP、分级安全与实机闭环如何重塑工业 AI Agent ？ - 知乎",
-        "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞 | iThome"
+        "「AI工程師」政治宗教及社福相關業找工作職缺｜2026年12月",
+        "Responsible AI | Gemini platform | Google Cloud Documentation",
+        "Best of Product Hunt: December 20, 2026 | Product Hunt"
       ]
     },
     {
@@ -22,31 +22,31 @@
       "icon": "🔬",
       "summary": "科技前沿领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "全球财经快讯_东方财富网",
-        "投资人眼中的2027年：市场告别“AI狂热”",
-        "Off Screen - AI 时代新硬件专题沙龙 - 联谱 Lianpu"
+        "济南市2026年16项创新成果发布 覆盖量子信息、生物医药等前沿赛道_搜狐网",
+        "PsiQuantum Was Valued at $7 Billion Before Finishing a Machine",
+        "ICAIDSIIS 2026 Shanghai, China | International Conference on Artificial Intelligence, Data Science and Intelligent Information Systems"
       ]
     },
     {
       "id": "business",
       "name": "商业动态",
       "icon": "💼",
-      "summary": "商业动态领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "商业动态领域今日共有 6 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "经济简报 | 2026年12月18日：美光季度营收创纪录",
-        "优必选的2026：还在追赶后来者，又要应对跨界者-36氪",
-        "从“超级个体”到“超级智体”：AI 时代产业组织的深刻变革 - 搜狐"
+        "新浪财经_金融信息服务商",
+        "中证科技(931186)_股票行情_走势图—东方财富网",
+        "China Railway (CR) 3.9% Dec 2026 CNY Bond | CND000000ZF4"
       ]
     },
     {
       "id": "web3",
       "name": "Web3",
       "icon": "⛓️",
-      "summary": "Web3领域今日共有 6 条重要资讯，涵盖行业最新动态和技术突破。",
+      "summary": "Web3领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "12月18日-比特币反弹精准触及压力位，回落行情还会持续吗？",
-        "Here's How Blockchain May Change Digital Marketing",
-        "a16z解讀Stripe邏輯與未來的API，AI如何改變支付和計費？ | 鉅亨網"
+        "加密货币新闻第5864页| HTX资讯",
+        "加密货币新闻第5855页| HTX资讯",
+        "Sushiswap V3(Optimism)交易所行情 - 币圈子"
       ]
     },
     {
@@ -55,9 +55,9 @@
       "icon": "🏥",
       "summary": "医疗健康领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "喝“牛马续命茶”能老得慢？上海交大：咖啡因摄入得越多，表观遗传衰老速度越慢｜时光派会员长寿资讯分享2026/12/17",
         "医药健闻-美通国际",
-        "希華醫藥完成整合Clearside Biomedical全部核心資產 - PR Newswire"
+        "生技醫療|產業新聞|產科國際所【IEK產業情報網】",
+        "现场签约！川渝联动划定专项合作"
       ]
     },
     {
@@ -66,9 +66,9 @@
       "icon": "🌱",
       "summary": "绿色能源领域今日共有 8 条重要资讯，涵盖行业最新动态和技术突破。",
       "highlights": [
-        "2026年12月18日星期五 AI 日程：19 个大会、发布与直播｜AI 下一刻",
-        "全天连续运行：绍兴上虞一套系统的土壤恢复账-杭州科得低碳节能科技有限公司",
-        "「OSCAR·开源之书·共读」线下分享交流·上海站·2026-12-19 | 「开源之书 · 共读」"
+        "新京报零碳研究院2026年度十大绿色发展案例揭晓|氢能|新能源|绿色低碳_网易订阅",
+        "ESG不只是“交作业”，企业怎么把绿色账算成经济账？_价值_皮猛_核算",
+        "从一吨纸板到一条鱼 银行也关心企业的碳排放_凤凰网"
       ]
     }
   ]
