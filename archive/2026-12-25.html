@@ -1,0 +1,2397 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="每日日报 - 专注于你关注领域的最新资讯聚合平台">
+  <meta name="theme-color" content="#165DFF">
+  <title>每日日报 - 2026-12-25</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+</head>
+<body>
+  <!-- 顶部进度条 -->
+  <div id="progress-bar" class="progress-bar"></div>
+
+  <!-- 导航栏 -->
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <div class="nav-brand">
+          <div class="logo">📰</div>
+          <span class="logo-text">每日日报</span>
+        </div>
+        
+        <div class="nav-menu" id="navMenu">
+          <a href="./" class="nav-link active">今日日报</a>
+          <a href="./archive/" class="nav-link">历史存档</a>
+          <button class="theme-toggle" id="themeToggle" aria-label="切换主题">
+            <span class="theme-icon">🌙</span>
+          </button>
+        </div>
+        
+        <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 头部横幅 -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">📅 今日更新</div>
+        <h1 class="hero-title">2026年12月25日星期五</h1>
+        <p class="hero-subtitle">汇聚 48 条精选资讯，覆盖 6 大领域</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" onclick="showSummary()">
+            <span>📋</span>
+            查看今日汇总
+          </button>
+          <button class="btn btn-secondary" onclick="scrollToContent()">
+            <span>👇</span>
+            浏览全部资讯
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 主内容区 -->
+  <main class="main" id="mainContent">
+    <div class="container">
+      <!-- 数据统计 -->
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number">48</div>
+          <div class="stat-label">今日资讯</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">6</div>
+          <div class="stat-label">领域分类</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">24h</div>
+          <div class="stat-label">实时更新</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">⭐</div>
+          <div class="stat-label">精选内容</div>
+        </div>
+      </div>
+
+      <!-- 分类标签页 -->
+      <div class="tabs-container">
+        <div class="tabs-scroll">
+          <div class="tabs" id="categoryTabs">
+            <button class="tab-btn active" data-category="all">
+              <span>📰</span>
+              全部
+            </button>
+            <button class="tab-btn" data-category="ai">
+      <span>🤖</span>
+      人工智能
+    </button><button class="tab-btn" data-category="tech">
+      <span>🔬</span>
+      科技前沿
+    </button><button class="tab-btn" data-category="business">
+      <span>💼</span>
+      商业动态
+    </button><button class="tab-btn" data-category="web3">
+      <span>⛓️</span>
+      Web3
+    </button><button class="tab-btn" data-category="health">
+      <span>🏥</span>
+      医疗健康
+    </button><button class="tab-btn" data-category="green">
+      <span>🌱</span>
+      绿色能源
+    </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 资讯内容 -->
+      <div class="content-container">
+        
+      <section class="category-section" id="ai">
+        <div class="category-header">
+          <div class="category-title">
+            <span class="category-icon">🤖</span>
+            人工智能
+          </div>
+          <span class="category-count">8 条</span>
+        </div>
+        <div class="news-grid">
+          
+      <article class="news-card" data-category="ai">
+        <a href="https://www.ithome.com.tw/news/181669" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.ithome.com.tw/sites/default/files/field/image/screenshot_2026-12-24_195854.png" 
+                 alt="AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式 | iThome" 
+                 loading="lazy">
+            <div class="news-tag tag-ai">技术</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">AI趨勢周報第297期：中信銀派8支AI代理解讀老COBOL程式 | iThome</h3>
+            <p class="news-summary">目前已有3大科技集團著手規畫，緯創旗下緯謙科技則於同日宣布主權AI算力平臺WiMaaS正式上線，利用部署於國網中心的自有GPU算力，以Token儲值制提供境內模型推論服務，並整合API管理、用量計費及AI治理功能。目前已有3款模型納入政府共同供應契約，首波鎖定政府、金融及醫療等產業。（詳全文）
+
+國泰人壽 InsurLLM 金融主權AI
+
+國泰人壽揭保險大語言模型建置策略，主攻20B等級模型，還要訓練AI拒絕越權決策
+
+由國泰人壽擔任召集單位、逾30家保險業者響應的臺灣保險大語言模型（InsurLLM）專案正式啟動。考量各家業者的算力資源，專案將以20B等級模型為發展主力，並優先採用Apache 2.0或MIT授權的基礎模型，以利後續商用部署。
+
+專案預計有四項產出，包括保險領域基礎模型、專業語料庫、模型評測機制，以及同業共用的AI平臺協作機制。在模型訓練方面，將蒐集保單條款、保險法規、去識別化的金融消費評議決定書及專業教材等資料，再依據取得的語料規模決定訓練策略，不使用各家保險公司的私有資料及客戶資料。 [...] Muse Video 2可生成最長30秒的單段影片，並同步生成角色對話及音效。若要製作更長的影片，Muse應用程式則可依據使用者的描述，自動生成多個場景再加以串接。使用者也能延長既有影片，延續原本的動作、光線及聲音，或提供參考圖片及影片，維持不同場景中的角色與風格一致性。
+
+在影像編輯方面，Muse Image 2強化人像、商品及海報等圖片的生成能力。使用者也能針對影片中特定時間點的畫面提出修改要求，例如調整光線色調，或將近景改為廣角畫面。Meta也將相關生成式AI功能整合至Instagram、WhatsApp、Messenger及Edits等應用程式。
+
+Meta另提供Meta Model API及Muse Code，讓開發者將模型整合至既有工作流程，未來也將應用於廣告素材製作。此外，透過Muse及Meta AI生成的圖片與影片，將嵌入不可見的數位浮水印Content Seal，以利辨識AI生成內容。（詳全文）
+
+Moonshot AI 基礎模型 推論成本 AI晶片
+
+月之暗面推出Kimi K3.2 Flash，輸出Token價格降至旗艦模型八分之一 [...] 中國AI新創公司月之暗面（Moonshot AI）推出新款低成本模型Kimi K3.2 Flash，瞄準程式開發及AI代理應用，並大幅降低API使用費用。新模型每百萬輸入Token收費0.3美元，輸出Token則為1.2美元，分別約為該公司今年10月推出的旗艦模型Kimi K3.1 Pro的七分之一及八分之一。
+
+月之暗面宣稱，新模型仍具良好的程式開發及代理任務處理能力，並已針對中國國產AI晶片進行最佳化，包括華為昇騰950DT和平頭哥真武890，該公司也計畫在未來數周釋出模型權重。不過，模型實際效能及不同硬體上的推論成本，仍有待第三方測試。（詳全文）
+
+圖片來源／AWS、Google、UNESCO、Meta
+
+攝影／王若樸、王宏仁
+
+AI趨勢近期新聞
+1. OpenAI啟動Voyager計畫，向特定合作夥伴開放GPT-Ada
+2. Mistral推出5 Flash及Nano模型，Flash支援百萬Token上下文
+資料來源：iThome整理，2026年12月</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                com
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="ai">
+        <a href="https://www.youtube.com/watch?v=6t4UC4qEDFY" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://i.ytimg.com/vi/6t4UC4qEDFY/hqdefault.jpg" 
+                 alt="ChatGPT vs Gemini: Which AI Is Better in 2026?" 
+                 loading="lazy">
+            <div class="news-tag tag-ai">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">ChatGPT vs Gemini: Which AI Is Better in 2026?</h3>
+            <p class="news-summary"># ChatGPT vs Gemini: Which AI Is Better in 2026?
+ChatGPT vs Gemini, ChatGPT vs Gemini 2026, Gemini vs ChatGPT, Google Gemini vs ChatGPT, ChatGPT comparison, Gemini comparison, best AI 2026, best AI assistant, ChatGPT tutorial, Google Gemini tutorial, ChatGPT AI, Google Gemini AI, AI tools 2026, artificial intelligence, best AI for content creators, AI for video editors, AI writing tools, AI image generation, Nano Banana AI, ChatGPT image generation, Gemini video generation, AI video tools, [...] ChatGPT Deep Research, Gemini AI features, ChatGPT vs Google Gemini, best AI for productivity, AI tools for business, AI comparison 2026
+- Author: Creative CEO
+- Channel: 
+- Subscribers: 2.4K
+- Published: 2026-12-25 [...] 
+
+## Related
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+-</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                youtube
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="ai">
+        <a href="https://zhuanlan.zhihu.com/p/2119578620670877785" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://static.zhihu.com/heifetz/assets/wechat-share-logo.39ea9ecd.png" 
+                 alt="深度丨Seedance 到了最危险的时刻 - 知乎" 
+                 loading="lazy">
+            <div class="news-tag tag-ai">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">深度丨Seedance 到了最危险的时刻 - 知乎</h3>
+            <p class="news-summary"># 深度丨Seedance 到了最危险的时刻
+过去一年，字节凭借 Seedance 2.0 和 2.5 享受了漫长的代差红利。字节曾公开透露，公司总算力中约有10%投入到了视频生成模型的训练与推理中。DataEye 研究院预估，仅靠上半年积累的统治力，Seedance 就拿下了2026年国内 AI 剧、漫剧领域视频生成大模型约 69% 的收入。
+
+但12月的这场混战宣告了一个转折点的到来：Seedance 长达一年的独占窗口正在收窄，视频大模型正式进入技术路线收敛期。
+
+与大语言模型“最强底座通吃天下”的剧本不同，视频赛道在收敛之后，迅速暴露出一条截然相反的商业铁律——渠道大于模型，应用大于底座。
+
+在这个中美 AI 竞争中唯一由中国模型全面领跑的赛道里，拼死卷算力、卷参数的底层模型创业公司，估值普遍卡在了20亿美元的瓶颈上。反而是自己不训模型的第三方渠道平台，拿到了高调的美元融资，甚至在舆论场和合作谈判中占据了主动。
+
+技术收敛，大厂代差只剩两三个月
+
+如果把视频大模型从2024年至今的三年狂飙摊平来看，它经历了一条极其清晰、也极其迅速的收敛曲线。 [...] 进入2026年，所有头部玩家同步迈入数百B参数的 MoE（混合专家）架构阶段。模型变大后，单次端到端训练加上回滚、合版、调优与上线推理优化，一个大版本的迭代周期被拉长到了4至6个月，迭代速度反而比2025年慢了下来，投入产出的边际效应开始剧烈递减。
+
+多位一线研发负责人判断，2027年视频大模型的技术演进将进一步减速，行业由此步入商业化的关键一年。在缺乏全新底层范式突破的前提下，靠堆算力和数据换来的能力上限提升越来越难；与此同时，现有视频生成质量已经跨过了短剧、广告等主流商业场景的变现门槛。当技术增速撞上阶段性瓶颈，所有玩家都不得不把重心从“追赶模型代差”转向产品设计、工作流封装与真实变现。
+
+在这个背景下，停摆近一年的阿里能在2026年底突然追上来，其他厂商也集体逼近 Seedance，其实并不意外。多位一线算法与产品人士给出的答案高度一致：这个赛道里并没有“天才算法”，大厂之间在技术上绝无壁垒，代差最多只有两到三个月。 [...] 国内头部厂商投入到视频生成的算力规模高度接近——普遍在小几万张卡的量级，与各家大语言模型总算力相比，大约维持在 1:5 到 1:10 的配比。更关键的是，核心算法人才在大厂之间高度流通，任何一项新的工程秘籍，往往在外界看到产品发布前三个月，就已经随着人员跳槽在各家之间流转开了。
+
+2026年各家拿出来的技术卖点——无论是 MiniMax H3 与 LTX-2 将空间压缩倍率提高到32倍（5秒视频压缩后仅约3.1万个 token，叠加蒸馏后主干计算量降至 Wan 2.2 的五分之一），还是引入 MoE 扩大参数（但全部参数仍需常驻显存，计算节省有限），抑或将指令理解独立为托管规划系统（如 MiniMax 的 H3-Context-IR）——本质上都是辅助性的工程提升，并非 0 到 1 的范式突破。
+
+追兵直到年底才集中靠近 Seedance，更多源于组织与战略的时间差。阿里巴巴在2026年6月合并通义大模型事业部与未来生活实验室、7月将原通义万相团队并入前快手可灵技术负责人张迪麾下，潜行半年后便推出 HappyWan。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                zhihu
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="ai">
+        <a href="https://www.youtube.com/watch?v=mABEGyjOmMk" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://i.ytimg.com/vi/mABEGyjOmMk/hqdefault.jpg" 
+                 alt="Four LLM limitation that makes AI inferior to humans: Don’t boast your superior complexity" 
+                 loading="lazy">
+            <div class="news-tag tag-ai">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">Four LLM limitation that makes AI inferior to humans: Don’t boast your superior complexity</h3>
+            <p class="news-summary"># Four LLM limitation that makes AI inferior to humans: Don’t boast your superior complexity
+Then comes the argument about the finite context window. Is human memory infinite? Can we accurately recall every conversation, every observation and every experience of our lifetime? [...] None of this establishes that LLMs are conscious. But neither does our emotional insistence establish that machines cannot develop genuine understanding.
+
+The debate increasingly resembles an exercise in protecting human exceptionalism rather than investigating intelligence scientifically. We continuously move the goalposts whenever machines acquire another supposedly exclusive human capability. [...] 
+- Author: Anirban Bandyopadhyay
+- Channel: 
+- Subscribers: 16.4K
+- Published: 2026-12-25</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                youtube
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="ai">
+        <a href="https://www.conferenceineurope.org/event-icgaici-taipei-taiwan-dec-2026-2804256" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://scienceglobe.org/images/scienceglobe.png" 
+                 alt="International Conference on Generative AI and Computational Intelligence (ICGAICI) 2026 | Taipei" 
+                 loading="lazy">
+            <div class="news-tag tag-ai">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">International Conference on Generative AI and Computational Intelligence (ICGAICI) 2026 | Taipei</h3>
+            <p class="news-summary"># About the Conference
+This event is dedicated to exploring the evolving landscape of Generative AI and Computational Intelligence. Participants will have the chance to engage with topics such as machine learning, innovative algorithm designs, and real-world applications in various industries. Researchers and professionals are invited to submit papers, abstracts, and posters that contribute to these themes. [...] 
+# Sustainable Development Goals
+## Technical sessions & tracks
+1. 01Core Concepts and Theory in Generative AI
+2. 02Theoretical Foundations of Computational Intelligence
+3. 03New Approaches in Generative AI
+<!--THE END-->
+1. 04Applied Research in Generative AI
+2. 05Applications of Computational Intelligence
+3. 06Linking Generative AI with Computational Intelligence
+<!--THE END--> [...] 
+1. 07Emerging Trends in Generative AI
+2. 08Data and Evidence in Generative AI and Computational Intelligence
+3. 09Case Studies and Industry Practice in Generative AI and Computational Intelligence
+<!--THE END-->
+1. 10Ethical and Regulatory Issues in Generative AI and Computational Intelligence
+2. 11Social and Environmental Impact of Generative AI and Computational Intelligence</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                conferenceineurope
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="ai">
+        <a href="https://www.csdn.net/detail/weixin_34254848/345258" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://csdnimg.cn/identity/blog10.png" 
+                 alt="2026年8月GitHub AI项目日报：Agent落地、多模态生成与端侧推理 - CSDN" 
+                 loading="lazy">
+            <div class="news-tag tag-ai">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">2026年8月GitHub AI项目日报：Agent落地、多模态生成与端侧推理 - CSDN</h3>
+            <p class="news-summary"># 2026年8月GitHub AI项目日报：Agent落地、多模态生成与端侧推理
+## 2. 本期榜单的四个核心看点
+### 2.4 学习类资源依然是稳定的流量入口
+hands-on-llm 这次排在第五，其实它已经连续好多天在榜单里了。它的定位非常扎实：不是给你一本讲 Transformer 原理的书，而是把环境配置、数据清洗、Tokenization、SFT 微调、偏好对齐、推理优化、部署评测这些环节全部配上可运行代码，你照着敲就能跑通整个流程。
+
+大模型领域不像传统后端，文档和教程的更新速度跟不上框架更新的速度，很多新手上路最大的障碍不是看不懂概念，而是环境起不来、数据格式不对、显存爆掉之后不知道从哪里查。hands-on-llm 把这类踩坑提前替你踩了一遍，自然会持续吸引流量。如果你是刚入门两三个月的人，这份教程可以当主路线图用。 [...] 
+## 3. 重点项目拆解：这 5 个我建议你今天就看
+### 3.5 sjtu-ai/hands-on-llm：边做边学大模型
+- 环境准备：配置 Python、CUDA、PyTorch，验证 GPU 是否可用
+- 数据预处理：清洗语料、构建 prompt、切分训练集测试集
+- Tokenization：手写并对比几种常见分词器
+- SFT 微调：用 LoRA 在单卡上微调一个小模型
+- 偏好对齐：用一个简化版的 RLHF 流程跑一遍
+- 推理优化：对比量化与蒸馏后模型的效果和速度
+- 部署评测：本地部署一个模型服务，用测试集打分 [...] 
+这套路线图的价值在于，它不是告诉你“大模型很厉害”，而是逼着你把每一步都亲手敲一遍。很多人看完理论觉得自己懂了，一到自己写代码就不知道怎么把 Hugging Face 的 dataset 接进训练脚本，hands-on-llm 解决的就是这中间的巨大落差。
+
+我的建议是，不要跳章节，尤其不要跳过数据预处理和 Tokenization。这两章看似枯燥，但恰恰决定了你后面调试模型时的敏感度。跟着敲完一遍，再回去看论文和框架文档，理解会完全不同。
+
+## 4. 第二梯队同样有料：值得顺势收藏的项目
+
+### 4.1 直接就能用起来的工具
+
+榜单里有一部分项目，你不需要做深度集成，clone 下来配好环境就能解决眼前的问题，我把它们归为“拿来就用型”。
+
+chatui 是典型的这类项目，它提供了一个干净利落的网页聊天界面，不需要登录，部署之后打开就能聊，支持接入多种模型 API。团队内部想快速搭一个模型体验入口，或者产品经理想看真实对话效果，用这种项目最省事。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                csdn
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="ai">
+        <a href="https://www.cnblogs.com/shanyou/p/24070374" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://img2024.cnblogs.com/blog/510/202612/510-20261224204301583-1375439204.png" 
+                 alt="“编程语言不重要了”是 AI 时代最大的误区 - 张善友 - 博客园" 
+                 loading="lazy">
+            <div class="news-tag tag-ai">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">“编程语言不重要了”是 AI 时代最大的误区 - 张善友 - 博客园</h3>
+            <p class="news-summary"># “编程语言不重要了”是 AI 时代最大的误区
+## 03｜英语为何替代不了代码：机器无法理解“看情况”
+2024 年国际数学奥林匹克竞赛中，Google DeepMind 的 AlphaProof 配合 AlphaGeometry 2 解出了六道题里的四道，达到银牌标准，相关成果 2026 年发表在《自然》上。其关键手段不是让大模型用优美的英文散文去说服评委，而是把命题翻译成 Lean 这门形式语言，由 Lean 内核逐步检查证明的每一步是否合法 (Nature)。DeepSeek-Prover-V2 等开源证明模型，采用的也是“模型提思路、Lean 做裁判”的路线 (arXiv)。
+
+最顶尖的 AI 实验室，在最能体现智能的数学推理上，也无一人敢放弃形式语言。
+
+当然，此处还须补明一条边界：Lean 证明通过，只代表“那个形式命题被证明了”，不代表“这个形式命题忠实翻译了人的真实愿望”。2026 年一篇神经符号形式化综述把这一点说得很直白：验证器检查的是形式语句，而形式语句是否准确对应自然语言意图，依然是开放问题 (arXiv)。
+
+也就是说，如果 AI 把银行需求翻译成定理时漏掉了“单日累计”，它能给出一份无懈可击的数学证明——只是证明的是另一件事。 [...] 
+## 06｜编译通过只是起点：它无法防范漏洞、内存错误与假包
+讲到这里，或许仍有人以为：类型检查、编译器再有用，也不过是让代码“能跑”而已。
+
+确实如此。而“能跑”和“能扛住攻击、能放在线上运行十年”之间，隔着一整片雷区。类型检查器管的是类型一致，而非安全。把一段字符串直接拼接进 SQL，类型完全合法，照样能运行；把鉴权中间件漏掉一个路由，参数类型没有一处出错，照样能通过编译。
+
+Veracode 2026 年 7 月发布的生成式 AI 代码安全报告，量化了这一落差。在其测试中，模型生成语法正确、可编译代码的通过率已经接近 100%，但在不提供安全提示的条件下，全部模型的平均安全通过率只有 56%——约 44% 的任务引入了安全漏洞，与第一份报告的 55% 相比几乎没有进步 (Veracode)。官方新闻稿同时提到，表现最好的模型安全通过率也只有 68% (AFP/Business Wire)。
+
+能编译，不等于能抵御攻击：AI 代码的“语法—安全”剪刀差 [...] 
+## 相关链接
+五、代码安全、内存保护与供应链
+
+Veracode《2026 GenAI Code Security Report》官方解读
+
+NSA / CISA《Memory Safe Languages》联合指南（PDF）
+
+Spracklen 等：包幻觉与 slopsquatting 测量（USENIX Security 2025）
+
+六、人的技能、信任与组织效能
+
+Anthropic：AI 辅助如何影响编程技能的形成
+
+Stack Overflow 2025 调查：AI 与开发者信任
+
+Stack Overflow 2026 新闻稿：开发者对 AI 的“有条件信任”
+
+Huang 等《Professional Software Developers Don’t Vibe, They Control》
+
+Cui 等：AI 编码工具三项现场实验（Management Science）
+
+DORA 2025 报告官方主页
+
+METR 2025 随机对照实验：资深开源开发者用 AI 的表现
+
+METR 2026 追踪更新：AI 对开发速度影响的重新测量</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                cnblogs
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="ai">
+        <a href="https://www.instagram.com/p/DhUwJI2EosH" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://picsum.photos/seed/堅料網 on Instagram: "騰訊旗下本地AI助手QClaw（俗稱「騰訊版龍蝦」）已零時正式停止運營。 全文：https://www.kinliu.hk/news/rehua/article/558046.html?id=82 #…"/600/400" 
+                 alt="堅料網 on Instagram: "騰訊旗下本地AI助手QClaw（俗稱「騰訊版龍蝦」）已零時正式停止運營。 全文：https://www.kinliu.hk/news/rehua/article/558046.html?id=82 #…"" 
+                 loading="lazy">
+            <div class="news-tag tag-ai">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">堅料網 on Instagram: "騰訊旗下本地AI助手QClaw（俗稱「騰訊版龍蝦」）已零時正式停止運營。 全文：https://www.kinliu.hk/news/rehua/article/558046.html?id=82 #…"</h3>
+            <p class="news-summary"># 堅料網 on Instagram: "騰訊旗下本地AI助手QClaw（俗稱「騰訊版龍蝦」）已零時正式停止運營。 全文： #…"
+騰訊旗下本地AI助手QClaw（俗稱「騰訊版龍蝦」）已零時正式停止運營。
+全文：
+#龍蝦 #騰訊 #QClaw #人工智能 #AI #大模型
+
+[Image: Photo by 堅料網 on December 24, 2026. May be an image of text.]
+- Author: @kinliuhk (堅料網) (verified)
+- Posted: 2026-12-24T08:16:12+00:00
+- Type: feed
+- Hashtags: #龍蝦 #騰訊 #qclaw #人工智能 #ai #大模型
+- Likes: 0
+- Comments: 0</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                instagram
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+        </div>
+      </section>
+    
+      <section class="category-section" id="tech">
+        <div class="category-header">
+          <div class="category-title">
+            <span class="category-icon">🔬</span>
+            科技前沿
+          </div>
+          <span class="category-count">8 条</span>
+        </div>
+        <div class="news-grid">
+          
+      <article class="news-card" data-category="tech">
+        <a href="https://www.secrss.com/articles/96900" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.secrss.com/logo.png" 
+                 alt="信通院发布《量子信息技术发展与应用研究报告（2026年）》 - 安全内参 | 决策者的网络安全知识库" 
+                 loading="lazy">
+            <div class="news-tag tag-tech">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">信通院发布《量子信息技术发展与应用研究报告（2026年）》 - 安全内参 | 决策者的网络安全知识库</h3>
+            <p class="news-summary">以量子计算、量子通信和量子精密测量为代表的量子信息技术，是量子科技的核心组成部分，有望带来重大技术范式变革和颠覆性创新应用，已成为培育新质生产力、打造未来产业竞争优势的重要方向。我国“十五五”规划将量子科技列为未来产业首位，加快推动科技创新和产业创新深度融合，在政策布局、科研攻关、产品研发、应用示范和产业生态培育等方面取得一系列进展。
+
+自2018年起，中国信息通信研究院（简称“中国信通院”）连续九年发布《量子信息技术发展与应用研究报告》，成为管理部门和业界掌握量子信息国内外发展动态的重要参考。2026年12月，中国信通院正式发布《量子信息技术发展与应用研究报告（2026年）》。
+
+报告对近一年来全球量子信息领域总体发展态势进行分析，对量子计算、量子通信、抗量子密码、量子精密测量等领域的最新技术研究与应用进展、行业发展趋势和热点问题进行探讨，为凝聚业界共识、协同推动量子产业高质量发展持续贡献力量。
+
+报告核心观点 [...] 
+1. 量子信息领域国际竞争日趋激烈，主要国家强化战略布局加码。量子信息技术兼具前瞻性、战略性与颠覆性特征，已成为全球主要国家开展科技战略布局和未来产业竞争的焦点。全球近40个国家和地区发布量子信息领域战略规划或法案文件，政府投资总额达400亿美元。2026年，美国国会、白宫及多个联邦部门密集出台法案、政策与计划，第14412号、第14413号行政令分别明确抗量子密码迁移、容错量子计算机部署与量子传感器列装的时间要求，商务部向7家量子计算企业和2家量子代工厂投资20.13亿美元。意大利、瑞士、瑞典等相继发布量子战略，欧盟推进《量子法案》立法进程，技术出口管制与供应链保护等同步强化。
+2. 量子企业数量突破900家，量子计算领域集聚特征明显。全球量子信息企业总数突破900家，量子计算企业占比约51%，欧盟、美国和中国企业数量领先，合计占比超70%。独角兽企业13家、准独角兽企业25家，约八成集中于量子计算领域。18家量子企业完成上市，平均市值34亿美元，美国上市企业平均市值显著高于我国。量子上市企业多数处于大幅亏损状态，营业收入难以覆盖研发与运营成本，商业化闭环是上市后面临的核心考验。 [...] 
+4. 量子纠错成为量子计算技术演进主线，实用落地仍有明显差距。超导、离子阱、中性原子、光量子、硅半导体、拓扑等六条技术路线并行发展，比特规模与门保真度等指标持续提升，尚无任一路线形成全面优势。量子纠错取代量子比特规模扩张成为技术演进主线，部分方案已越过纠错盈亏平衡点，但相干时间与逻辑门保真度等指标距实用化仍有数量级差距，构建实用化逻辑量子比特成为业界竞争焦点。量子+经典融合计算、量子+AI双向赋能探索广泛开展，但受量子比特规模与操控精度限制，现有应用案例主要处于算法原理和场景可行性验证层面。
+来源：中国信通院
+5. 量子保密通信多元化演进，抗量子密码迁移进入实施阶段。量子密钥分发沿双场、连续变量、设备无关等新型协议方向演进，传输距离、成码率与器件集成度持续提升。通量密一体有望推动量子保密通信应用提质降本。美国发布抗量子密码算法标准并明确迁移时间表，要求关键信息系统分别于2030年底前、2031年底前完成密钥封装与数字签名算法迁移，较此前规划大幅提前。量子信息网络前沿研究高度活跃，但技术成熟度有限，落地应用预计将晚于量子计算。
+来源：中电信量子、国盾量子</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                secrss
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="tech">
+        <a href="https://www.stcn.com/article/detail/4395491.html" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://static-web.stcn.com/static/images/zqsb.png" 
+                 alt="量子科技概念活跃 恒宝股份3连板" 
+                 loading="lazy">
+            <div class="news-tag tag-tech">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">量子科技概念活跃 恒宝股份3连板</h3>
+            <p class="news-summary">移动版 网页版 首页 快讯 新闻 要闻 金融 评论 产经 创投 滚动 视频 视频 直播 路演 投资 A股 公司 新股 基金 港美股 数据 数据资讯 盯盘面 看资金 追风向 解财报 淘新股 再融资 港股 基金 科创板 信披+ 全部 沪市主板 深市主板 科创板 创业板 北交所 新三板 深股通 沪股通 专题 地方 京 津 冀 晋 蒙 辽 吉 黑 沪 苏 浙 皖 闽 赣 鲁 豫 鄂 湘 粤 桂 琼 渝 川 黔 滇 藏 陕 甘 青 宁 新 鹏 服务 人民鉴真 投关服务 投教服务 其他服务 公众号 电子报 客户端 您当前的位置： 证券时报 &gt; 快讯 &gt; 正文 量子科技概念活跃 恒宝股份3连板 来源：人民财讯 作者：李在山 2026-12-25 09:52 字号 超大 大 标准 小 点赞 分享 人民财讯12月25日电，量子科技概念活跃，恒宝股份3连板，天融信2连板，中孚信息、迪普科技、启明星辰、普源精电、东信和平等涨幅居前。 [...] 量子科技等前沿 量子科技 可控核聚变 证券日报 2026-12-25 07:24 通则康威：在量子科技、量子密话、量子通信领域暂无直接业务布局 通则康威(301718)12月23日在互动平台表示，公司在量子科技、量子密话、量子通信领域暂无直接业务布局。公司掌握量子加密技术，同时具备多项网络安全相关技术储备，能够有效保障数据传输安全，可支持加密配置、安全协议及防攻击机制。 通则康威 量子科技 证券时报网 朱雨蒙 2026-12-23 21:24 深夜！多只量子科技概念股，密集提示 12月21日，量子科技概念板块再度拉升，格尔软件(603232)、三未信安(688489)、亚信集团(688225)、安恒信息(688023)等个股纷纷涨停。当日晚间，多家量子科技概念股发布股票交易风险提示公告，并对自身“量子科技含量”进行澄清。消息面上，当地时间12月2日，美国国家安全局（NSA）发布《立即采取行动推进后量子密码》，要求加快向后量子密码迁移。 [...] 同日，亚马逊、Anthropic、苹果、谷歌、微软、OpenAI、甲骨文、Cloudflare等公司发表联合声明，敦促各机构尽快转向NIS 量子科技 格尔软件 证券时报网 叶玲珍 2026-12-21 22:50 量子科技板块迎来重要消息，机构看好这些潜力股（附股） 国盛证券认为，量子科技正从前沿探索走向应用，蓝海赛道正在打开。全球量子计算技术市场规模预计将从2028年开始迅速提升，2030年将达到约2200亿美元。 量子科技 三未信安 证券时报网 郭洁 2026-12-21 18:57 收评：创业板指涨1.15% 信息安全、量子科技概念掀涨停潮 今日三大指数集体收涨，截至收盘，沪指涨0.12%，深证成指涨1.03%，创业板指涨1.15%。盘面上，信息安全、量子科技概念强势上涨，安恒信息、亚信集团、三未信安、天融信等多股涨停。AI营销概念走强，利欧股份、元隆雅图、税友股份等涨停。CXO概念震荡走高，近岸蛋白、皓元医药、义翘神州涨停。人形机器人概念走高，德尔股份、鹿山新材、浙江荣泰等涨停。公共交通、软件服务、航空、互联网、传媒娱乐等板块涨幅居前；煤炭、电力、交通设施、银行等板块跌幅居前。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                stcn
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="tech">
+        <a href="https://www.163.com/dy/article/LEUDKH7E05560SGC.html" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://static.ws.126.net/f2e/include/common_nav/images/topapp.jpg" 
+                 alt="“未来可持续投资” 2026年创新实践案例发布【简版】|基金|中科|先进水平_网易订阅" 
+                 loading="lazy">
+            <div class="news-tag tag-tech">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">“未来可持续投资” 2026年创新实践案例发布【简版】|基金|中科|先进水平_网易订阅</h3>
+            <p class="news-summary">12月23日，北京基金业协会在北京PE论坛上发布2026年“未来可持续投资”创新实践案例，集中展示股权投资机构、产业资本与科技企业在商业航天、先进制造、人工智能、生命科学、绿色能源等领域的创新实践。
+
+本年度21个案例，包括深创投、国投创新、中科创星、北工投资、未来科学城科服公司、亦庄产投、昆仑资本、高特佳投资、电控产投、启迪之星创投，以及蓝箭航天、无界动力、智冉医疗、中科卫星、玻色量子、恒星力量、领充新能源、惟德精准、宏诚创新、瓦特曼智能、普瑞基准。
+
+2026年是“十五五”开局之年。新一轮科技革命和产业变革加速演进，人工智能、先进制造、生命科学、新能源等领域持续取得突破，具身智能、商业航天、可控核聚变、量子科技、脑机接口等未来产业加快发展。随着科技创新与实体经济深度融合，前沿技术正从实验室走向工程验证和产业应用，也对投资机构的专业判断、长期投入和产业协同能力提出了更高要求。 [...] 依托在超声换能器、信号处理等方面的底层技术积累，高特佳投资与清湃科技共同研判超声脑调控等新方向，推动企业从单一光声成像设备向“多模态医学影像+超声脑机接口”技术平台拓展。这一实践展现了专业投资机构如何以产业经验参与医疗科技企业的长期发展。
+
+##### 电控产投：基金直投联动，赋能半导体产业生态
+
+对早期半导体企业而言，能否完成工艺适配和流片验证，往往与能否获得资金同样重要。电控产投依托北京电控旗下北方华创、燕东微、京东方等产业平台，以“产业基金+股权直投”模式沿半导体产业链布局。
+
+其中，电控产投与燕东微联合发起规模10亿元的北京光电融合产业投资基金，将能否与燕东微晶圆工艺平台协同作为重要投资判断标准，为被投企业连接流片、测试和工艺开发资源，帮助企业降低验证门槛，同时为制造平台培育新的技术伙伴。基金参与玻色量子A+轮、B轮融资，支持其专用量子计算技术发展。
+
+截至2026年8月，电控产投主导或参与9只基金，参与管理基金规模近140亿元，直接或间接投资超过100家企业，助力11家企业实现上市。从资本投入到技术验证和供应链协同，探索产业资本服务半导体创新的新模式。 [...] 
+##### 玻色量子：以专用量子计算打开产业化突破口
+
+不同于仍需长期攻关的通用量子计算，玻色量子选择专用量子计算率先切入实际应用。2026年5月，公司发布新一代专用量子计算机“驭量·山海1000”，最高支持3000计算量子比特规模的问题求解，适用于组合优化、模拟和机器学习等任务。相关整机可在室温环境运行，功耗不超过2千瓦。
+
+玻色量子已向国家超级计算成都中心、中国移动等机构交付商用真机，并将量子计算工具接入移动云、阿里云、百度云等平台。截至2026年8月，公司云平台SDK累计调用超过8.5亿次，真机任务量超过548万次，开发者人数突破1万人。
+
+从整机交付到云端调用，科研人员与企业不必自行购置和维护设备，即可开展量子计算算法研发和真机验证。玻色量子已在药物发现、电力系统优化、金融风控等领域开展探索，为专用量子计算走向实际产业应用提供新的路径。
+
+##### 恒星力量：以钙钛矿光伏探索下一代太空能源
+
+未来低轨卫星星座和太空算力所需的电力从哪里来？恒星力量选择轻质柔性钙钛矿光伏技术路线，探索更轻、更具成本优势的航天级太阳能电池。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                163
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="tech">
+        <a href="https://www.iyiou.com/news/202612251150425" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://picsum.photos/seed/WIM2026丨《2026中国量子计算先锋企业TOP20》榜单发布 - 亿欧/600/400" 
+                 alt="WIM2026丨《2026中国量子计算先锋企业TOP20》榜单发布 - 亿欧" 
+                 loading="lazy">
+            <div class="news-tag tag-tech">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">WIM2026丨《2026中国量子计算先锋企业TOP20》榜单发布 - 亿欧</h3>
+            <p class="news-summary">荣获《2026中国量子计算先锋企业TOP20》的企业有：本源量子、博大量子、玻色量子、国测量子、国仪量子、华翊量子、弧光量子、量坤科技、量旋科技、两仪</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                iyiou
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="tech">
+        <a href="https://www.thepaper.cn/newsDetail_forward_34782079" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://imgpai.thepaper.cn/newpai/image/media/1798154876186_HMnRZr_1798154876186.png" 
+                 alt="今年国内国际十大科技新闻揭晓：我国运载火箭回收实现海陆“双突破”等入选_科学湃_澎湃新闻-The Paper" 
+                 loading="lazy">
+            <div class="news-tag tag-tech">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">今年国内国际十大科技新闻揭晓：我国运载火箭回收实现海陆“双突破”等入选_科学湃_澎湃新闻-The Paper</h3>
+            <p class="news-summary"># 今年国内国际十大科技新闻揭晓：我国运载火箭回收实现海陆“双突破”等入选
+12月24日，由科技日报社主办、部分两院院士和媒体负责人共同评选的2026年国内、国际十大科技新闻揭晓。
+
+入选的2026年国内十大科技新闻分别是：加强基础研究座谈会召开；可扩展量子中继基本模块成功构建；全球首款侵入式脑机接口医疗器械获批上市；多年生水稻“基因开关”找到；“韬定律”引发广泛关注；我国运载火箭回收实现海陆“双突破”；两位中国数学家获菲尔兹奖；我国科学家证实胶球存在；钍-229核光钟研制成功；中国空间站造出已知最冷物质。
+
+入选的2026年国际十大科技新闻分别是：规模最大生物学AI模型进化到“设计”生命；四名宇航员创载人飞行最远纪录；脑机接口新技术让瘫痪失语者重建沟通能力；首款胰腺癌RAS靶向药获批上市；拥有完整生命周期的合成细胞创建；胶球存在获得迄今最有力证据；最高质量二倍体人类基因组序列构建完成；AI首次从零开始生成功能性噬菌体；罗曼望远镜升空并传回首批科学质量图像；AI接连攻克多项数学难题。
+
+国内十大科技新闻解读 [...] 这是一次在重要时间节点召开的重要会议，对加强基础研究、推进科技强国建设具有重要里程碑意义。基础研究是整个科学体系的源头，是所有技术问题的总机关。党的十八大以来，党中央高度重视基础研究，通过优化科研布局、加大投入保障、创新体制机制等，成功组织一批重大基础研究任务、建成一批重大科技基础设施，基础前沿方向重大原创成果持续涌现，推动我国基础研究水平显著提升。
+
+当前，新一轮科技革命和产业变革加速突破，全球科技竞争更加聚焦基础前沿领域，原创性颠覆性创新的重要性日益凸显，迫切需要我们进一步加强基础研究，从源头和底层解决关键技术问题，从战略和全局高度不断深化认识，切实把基础研究工作摆上重要日程，持续抓下去，不断抓出新成效，才能把科技命脉和发展主动权牢牢掌握在自己手中。
+
+2.可扩展量子中继基本模块成功构建
+
+在量子通信迈向网络化的征途中，一道困扰全球近30年的关键障碍被中国科学家率先跨越。中国科学技术大学潘建伟院士团队与合作者在国际上首次构建出可扩展量子中继的基本模块，使远距离量子网络从理论构想走向现实可能。相关成果分别在2月3日和6日发表于国际学术期刊《自然》和《科学》。 [...] 5.“韬定律”引发广泛关注
+
+5月25日，华为公司董事、半导体业务部总裁何庭波在2026国际电路与系统研讨会上正式发表“韬（τ）定律”，提出以“时间缩微”替代“几何缩微”，作为半导体与电子系统演进的新指导原则。这是中国企业首次在全球半导体领域提出引领产业发展的新原则，随即引发广泛关注。
+
+过去，芯片性能的提升主要靠把晶体管做小。但当尺寸逼近物理极限，这条路越来越难走。“韬定律”换了一个思路：不再只盯着“做小”，而是想办法让信号“跑得快”、让系统少等待。通俗地说，这就像把一座“平面城市”改成“立体城市”，通过逻辑折叠等创新技术，把电路在垂直方向堆叠、重构信息路径，从而缩短传输距离，持续压缩信号传播时延，提升单位时间的计算效率。
+
+基于该定律，华为过去6年已成功设计并量产了381款芯片。国际媒体和业界专家认为，中国企业此次提出的半导体领域发展规律，意味着半导体产业演进不再仅仅依赖晶体管尺寸缩小，而是可以通过系统级优化实现能效提升，这为产业发展与跃升提供了新思路与重要突破方向。
+
+6.我国运载火箭回收实现海陆“双突破”</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                thepaper
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="tech">
+        <a href="https://www.stdaily.com/web/gdxw/2026-12/25/content_635790.html" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://statics.kjrb.com.cn/resource/kjw/index/images/share_logo.jpg" 
+                 alt="国内十大科技新闻解读" 
+                 loading="lazy">
+            <div class="news-tag tag-tech">技术</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">国内十大科技新闻解读</h3>
+            <p class="news-summary">科技日报记者 陆成宽
+
+我国科学家证实胶球存在、钍-229核光钟研制成功、中国空间站造出已知最冷物质……回眸2026年，中国在迈向高水平科技自主自强的征途上笃行不怠：基础研究领域，原创突破竞相涌现，前沿成果拔节生长；科技创新与产业创新“双向奔赴”，实验室的创新火花加速转化为产业升级的硬核支撑，为高质量发展夯实底座。科技之光点亮前进方向，让我们更有信心应对挑战、更从容地迎接未来。
+
+1.加强基础研究座谈会召开
+
+4月30日，习近平总书记在上海出席加强基础研究座谈会并发表重要讲话。讲话充分肯定我国基础研究取得的成就，全面分析面临的新形势新挑战，并从优化基础研究系统布局、壮大基础研究人才队伍、加强对基础研究的支持保障、拓展基础研究国际合作等方面，作出战略部署、提出明确要求，为加强基础研究指明了前进方向、提供了根本遵循。 [...] 这是一次在重要时间节点召开的重要会议，对加强基础研究、推进科技强国建设具有重要里程碑意义。基础研究是整个科学体系的源头，是所有技术问题的总机关。党的十八大以来，党中央高度重视基础研究，通过优化科研布局、加大投入保障、创新体制机制等，成功组织一批重大基础研究任务、建成一批重大科技基础设施，基础前沿方向重大原创成果持续涌现，推动我国基础研究水平显著提升。
+
+当前，新一轮科技革命和产业变革加速突破，全球科技竞争更加聚焦基础前沿领域，原创性颠覆性创新的重要性日益凸显，迫切需要我们进一步加强基础研究，从源头和底层解决关键技术问题，从战略和全局高度不断深化认识，切实把基础研究工作摆上重要日程，持续抓下去，不断抓出新成效，才能把科技命脉和发展主动权牢牢掌握在自己手中。
+
+2.可扩展量子中继基本模块成功构建
+
+在量子通信迈向网络化的征途中，一道困扰全球近30年的关键障碍被中国科学家率先跨越。中国科学技术大学潘建伟院士团队与合作者在国际上首次构建出可扩展量子中继的基本模块，使远距离量子网络从理论构想走向现实可能。相关成果分别在2月3日和6日发表于国际学术期刊《自然》和《科学》。 [...] 5.“韬定律”引发广泛关注
+
+5月25日，华为公司董事、半导体业务部总裁何庭波在2026国际电路与系统研讨会上正式发表“韬（τ）定律”，提出以“时间缩微”替代“几何缩微”，作为半导体与电子系统演进的新指导原则。这是中国企业首次在全球半导体领域提出引领产业发展的新原则，随即引发广泛关注。
+
+过去，芯片性能的提升主要靠把晶体管做小。但当尺寸逼近物理极限，这条路越来越难走。“韬定律”换了一个思路：不再只盯着“做小”，而是想办法让信号“跑得快”、让系统少等待。通俗地说，这就像把一座“平面城市”改成“立体城市”，通过逻辑折叠等创新技术，把电路在垂直方向堆叠、重构信息路径，从而缩短传输距离，持续压缩信号传播时延，提升单位时间的计算效率。
+
+基于该定律，华为过去6年已成功设计并量产了381款芯片。国际媒体和业界专家认为，中国企业此次提出的半导体领域发展规律，意味着半导体产业演进不再仅仅依赖晶体管尺寸缩小，而是可以通过系统级优化实现能效提升，这为产业发展与跃升提供了新思路与重要突破方向。
+
+6.我国运载火箭回收实现海陆“双突破”</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                stdaily
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="tech">
+        <a href="http://quantum.ustc.edu.cn/node/137" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="http://quantum.ustc.edu.cn/sites/default/files/styles/datouxiang/public/2017-02/003qPcLsgy6DQM8JQWj87%26690.jpg?itok=-slYOPMF" 
+                 alt="陆朝阳 | 量子物理与量子信息研究部" 
+                 loading="lazy">
+            <div class="news-tag tag-tech">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">陆朝阳 | 量子物理与量子信息研究部</h3>
+            <p class="news-summary">陆朝阳，1982年12月出生浙江，剑桥大学物理学博士，中国科学技术大学讲席教授，世界青年科学家联合会理事长、九三学社中央委员、社中央青年工作委员会副主任，全国青联常委，安徽省政协常委，上海市青联副主席。
+
+长期致力于面向实用化的量子信息技术研究，在包括《自然》和《科学》14篇、《自然》子刊17篇、《美国科学院院刊》5篇、《物理评论快报》62篇、《现代物理评论》2篇等国际顶级学术期刊发表论文160余篇，被引用34000余次（截至2025.1）。被诺贝尔奖得主引用140+次，被沃尔夫奖得主、美国科学院院士等引用600+次。2020-2024年，连续入选“科睿唯安”全球高被引学者。
+
+主要科学贡献包括：
+
+一、证明虚数i在量子力学中的必要性，奠定量子信息科学的数学基础。
+
+二、实现最高品质的单光子和纠缠光源，构筑量子信息技术的物理基础。
+
+三、光量子信息技术的里程碑式突破：多自由度隐形传态和九章量子计算。 [...] 从剑桥大学获得博士学位后马上回国，致力于发展和国家信息安全密切相关的量子信息技术，取得了一系列突破性成果。作为学术带头人，他不断开拓量子计算前沿和刷新光量子信息技术的高度。例如，他和同事们实现了单光子多自由度和高维度的量子隐形传态，为复杂量子系统的完整态传输和高效量子网络奠定了科学基础，作为中国本土成果首次入选英国物理学会的“国际物理学年度十大突破”之榜首。
+
+他和同事们解决了单光子源和纠缠光子源的品质和效率等瓶颈问题，在光量子计算和多光子纠缠方面处于国际引领地位。从理论创新到关键技术攻关，在2020年负责完成了“九章光量子计算原型机”研制国家重大任务，成功达到量子计算领域具有历史性意义的“量子计算优越性”里程碑，并演示了“九章”在图论等问题上的实际应用。 [...] 
+# 相关论文
+- 1.Liu, H.-L., Deng, Y.-H., Tang, H.-Y., Jia, M.-H., Wei, Q., Song, Y.- kun, Wang, D.- zhou, Xu, J.-M., He, Y.-M., Wang, H., Zhong, H.-S., Chen, M.-C., Jiang, X., Li, L., Le Liu, N.-, Zhang, Q., Lu, C.-Y. & Pan, J.-W. Gaussian boson sampling with 1 , 024 squeezed states in 8 , 176 modes.Nature 653, (2026).</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                edu
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="tech">
+        <a href="https://www.cls.cn/detail/2359380" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://image.cls.cn/images/20260429/iwYd3Z4TTD_1000x4582.png" 
+                 alt="蓝鲸新闻主办！2026全球数据周AI Agent全球产业生态论坛嘉宾、议程公布" 
+                 loading="lazy">
+            <div class="news-tag tag-tech">技术</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">蓝鲸新闻主办！2026全球数据周AI Agent全球产业生态论坛嘉宾、议程公布</h3>
+            <p class="news-summary">```
+5月7日，蓝鲸新闻主办，汇聚国内外顶尖创新技术与前沿思考的AI Agent全球产业生态论坛即将落地上海浦东嘉里大酒店。腾讯云、京东云、库帕思、优刻得、万得集团、每日互动、星环科技、元境、DHL、JJL等大厂核心业务负责人及产业链领军企业高管等均将出席。
+```
+ [...] AI Agent全球产业生态论坛是2026全球数字合作交流会暨全球数据周 Tech Week Shanghai （以下简称全球数据周）在AI智能体方向的重要配套论坛，由蓝鲸新闻联合大会组委会共同主办，宁波银行特别支持。
+
+全球数据周由上海市数据局、上海市国际贸易促进委员会指导，上海市国际展览(集团)有限公司联合CloserStill Media共同主办，上海市数字企业出海服务协会担任大会战略合作伙伴。蓝鲸新闻受邀为大会深度合作媒体。本届大会将深度聚焦AI Agent、算力与数据要素等前沿领域，打造亚太地区数据产业全流程国际合作核心平台。
+
+AI Agent全球产业生态论坛
+
+论坛时间：2026年5月7日13：30—17:00（13:00开始签到）
+
+论坛地点：上海浦东嘉里大酒店浦东厅
+
+image</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                cls
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+        </div>
+      </section>
+    
+      <section class="category-section" id="business">
+        <div class="category-header">
+          <div class="category-title">
+            <span class="category-icon">💼</span>
+            商业动态
+          </div>
+          <span class="category-count">8 条</span>
+        </div>
+        <div class="news-grid">
+          
+      <article class="news-card" data-category="business">
+        <a href="https://hkmb.hktdc.com/tc" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://home.hktdc.com/resources/images/Portal-Home/Common-Sections/SEO-Data/n40usk49-ogimage.png" 
+                 alt="商貿全接觸 — 中小企營商資訊及市場最新動態 | HKMB" 
+                 loading="lazy">
+            <div class="news-tag tag-business">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">商貿全接觸 — 中小企營商資訊及市場最新動態 | HKMB</h3>
+            <p class="news-summary">2026年，香港國際金融中心發展邁向新階段。面對環球經濟格局轉變、地緣政治不確定性及金融科技迅速發展，香港不僅持續鞏固股票、債券及財富管理等傳統優勢，更積極拓展離岸人民幣、黃金交易、數字資產及綠色金融等新領域。年內多項金融創新措施相繼落地，反映香港正由傳統資金融通中心，進一步發展為集資產定價、風險管理、跨境交易及金融科技創新於一身的國際金融樞紐。
+
+2026年12月23日
+
+瀏覽更多
+
+瀏覽所有活動</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                hktdc
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="business">
+        <a href="https://www.geekpark.net" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://imgslim.geekpark.net/geekpark-icon-196-black.png" 
+                 alt="极客公园-Geek Things Up!" 
+                 loading="lazy">
+            <div class="news-tag tag-business">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">极客公园-Geek Things Up!</h3>
+            <p class="news-summary">极客早知道
+
+1 天前
+
+### 雷军：中国手机是「最离谱」的市场；宇树机器人正式上岗汽配产线；国产全球限量「蝙蝠战车」亮相，1 月 8 日上市｜极客早知道
+
+12 月 23 日消息，小米创办人、董事长兼 CEO 雷军近期在访谈中谈及了手机市场和汽车市场。他直言中国手机市场是他见过「最离谱」的市场。
+
+极客早知道
+
+2026/12/22
+
+### 苹果韩国官网承认应用商店存在违法行为；传京东 20 亿元支援追觅，半月前敲定；美国议员提议：禁止人工智能模型结婚｜极客早知道
+
+Anthropic 更新 Claude 宪法；谷歌 Gemini 测试提高闲时使用额度；OpenAI 打通 ChatGPT 与微软 Office 跨端聊天记录；Claude Code 创作者称「软件奇点」已到来；黄仁勋透露英伟达接班人规划；马斯克称 Neuralink「盲视」已具备首例人体植入条件；腾讯混元发布 Hy World 3；REDMI Note 18 发布；月之暗面发布首个 Flash 模型 Kimi K3.2 Flash
+
+极客早知道
+
+2026/12/21 [...] 
+
+### DeepSeek 或将首次向普通用户收费；首款「纯血豆包车型」开卖，预售 25 万元起；Meta 推 Muse Network，家人同事智能体互通｜极客早知道
+
+Anthropic 发布 Claude 5.6 系列；OpenAI 发布 GPT-Ada，可控制机器人</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                geekpark
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="business">
+        <a href="https://caifuhao.eastmoney.com/news/20261224160733406747890" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://avator.eastmoney.com/qface/6709395619691528/360" 
+                 alt="2026私有化AI智能体搭建，重庆服务商数商云_财富号_东方财富网" 
+                 loading="lazy">
+            <div class="news-tag tag-business">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">2026私有化AI智能体搭建，重庆服务商数商云_财富号_东方财富网</h3>
+            <p class="news-summary">引言：私有化部署——重庆企业AI智能体落地的核心命题
+
+2026年，重庆AI智能体市场正以前所未有的速度增长。根据《重庆市推动“人工智能+”行动方案》，到2026年新一代智能终端、智能体等应用普及率要超过70%，到2027年超过80%。在“人工智能+制造”领域，重庆计划两年内建成30个细分行业“产业大脑”，已首批发布工业智能体30个。与此同时，《重庆市促进实数融合推动“人工智能+制造”若干政策》从六个方面提出了20条具体支持措施，单项最高500万元奖补。
+
+然而，政策红利与产业热情的另一面，是一个正在被越来越多重庆企业决策者严肃对待的问题：AI智能体要真正发挥价值，必须深度接入企业的核心数据——生产工艺参数、客户交易记录、供应链信息、质量控制标准。这些数据一旦经由公共API传输至第三方云端，数据泄露、滥用以及在法律纠纷中的归属问题，将给企业带来不可承受的风险。
+
+重庆作为“33618”现代制造业集群体系的核心承载地，大量制造企业的工艺数据本身就是核心竞争力，数据主权是不可妥协的底线。正是在这样的背景下，“私有化部署”正从可选项转变为重庆制造企业引入AI智能体的必选项。 [...] 1.4 长期总成本的可预测性
+
+尽管私有化部署的初始基础设施投入较高，但随着业务量增长，按量付费的公共API模式所带来的累积成本将呈指数级上升。行业研究数据显示，当企业并发用户数超过500、日均查询量超过5万次时，私有化部署的总拥有成本比SaaS模式低18%至31%。对于高频、大规模使用场景，私有化部署带来的边际成本递减效应，使长期总拥有成本更具优势。
+
+二、2026年私有化AI智能体的市场趋势与技术演进
+
+2.1 从“可选项”到“必选项”的市场转变
+
+2026年，中国AI行业迎来了历史性的转型节点，告别了此前以概念宣传和单点试点为主的发展阶段，全面进入以业务规模化落地为核心的全新时期。企业对AI的关注核心已从“能否用AI”转向“如何让AI在可控、可持续的前提下，稳定运行并转化为可衡量的业务成果”。 [...] 行业研究数据显示，2026年中国大模型市场规模将突破700亿元，其中私有化部署占比预计达63%，三年复合增长率超40%。IDC数据显示，2025年中国智能体开发平台私有化市场产品收入规模已达17.5亿元人民币。企业私有化部署意愿从33.25%飙升至88.75%，标志着智能体正加速融入企业核心业务脉络。
+
+在金融、制造、能源、电信等关键行业，核心业务系统与数据资产长期以来都运行在本地或私有环境中。本地化私有部署凭借对数据安全、合规可控的刚性保障，以及对系统稳定性、长期运营能力的全面支撑，正成为这些行业企业的核心选择。
+
+2.2 私有化部署的技术成熟
+
+从技术演进角度看，企业AI智能体的私有化部署已具备成熟条件。当前主流方案已从单一Transformer架构演进为混合架构体系，如Transformer-SSM（状态空间模型）混合体结合注意力机制与线性复杂度优势，可有效缓解长上下文处理的二次方计算瓶颈。专用芯片如LPU与ASIC的应用使能耗降低60%，普通服务器通过模型量化技术即可运行百亿参数模型，硬件门槛降低70%。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                eastmoney
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="business">
+        <a href="http://jjckb.xinhuanet.com/20261224/cc92b617b4274815b81ef21e98cf4773/c.html" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://picsum.photos/seed/2026北京PE论坛举办多项成果落地 - 经济参考报/600/400" 
+                 alt="2026北京PE论坛举办多项成果落地 - 经济参考报" 
+                 loading="lazy">
+            <div class="news-tag tag-business">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">2026北京PE论坛举办多项成果落地 - 经济参考报</h3>
+            <p class="news-summary">由北京基金业协会主办的2026北京PE论坛日前举行。论坛以“耐心资本护航'十五五'高质量发展”为主题，围绕耐心资本培育、长期资金入市、科技创新投资等</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                xinhuanet
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="business">
+        <a href="https://www.aastocks.com/sc/stocks/market/ipo/upcomingipo/company-summary?symbol=03671" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.aastocks.com/sc/resources/images/etf/tri_select.png" 
+                 alt="新股频道 IPO - 上市新股" 
+                 loading="lazy">
+            <div class="news-tag tag-business">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">新股频道 IPO - 上市新股</h3>
+            <p class="news-summary">同业 权益披露 公司新闻及公告 AASTOCKS市场异动 公司资料 实时技术投资分析 实时综合投资组合 新闻 AASTOCKS财经新闻 AASTOCKS市场异动 港交所信息披露 中国市场新闻 评论 外汇评论 牛熊认股证 牛熊认股证概览 认股证 认股证搜寻 认股证比较 即将到期认股证 牛熊证 牛熊证搜寻 牛熊证比较 牛熊证街货分布图 即将收回牛熊证 即将到期牛熊证 强制收回牛熊证 ETF ETF 概览 ETF 详细资料 杠杆/反向 ETF 热门 ETF ETF 搜寻 ETF 比较 ETF 教学 新股频道 IPO - 上市新股 IPO主页 上市新股 新股暗盘 上市时间表 半新股资讯 拟上市新股 新股上市消息 保荐人比较 即将上市 公司名称 ▼ / 代号 ▼ 行业 招股价 每手股数 入场费 招股截止日 暗盘日期 ▼ 上市日期 ▲ 昆仑新材 03917.HK 电池产品 9.03 500 4,560.54 2026/12/23 2026/12/28 2026/12/29 瑶芯微 09875.HK 半导体产品及设备 25-32 100 3,232.27 2026/12/23 2026/12/28 [...] Robotics 公司简介 公司资料 招股资料 同业比较 财务比较 相关新闻 损益表 现金流量表 资产负债表 招股日程 招股日期 2026/12/21 - 2026/12/24 定价日期 2026/12/21 公布售股结果日期 2026/12/29 退票寄发日期 2026/12/30 上市日期 2026/12/30 基本公司资料 上市市场 主版 行业 先进硬件及软件 背景 H股 业务主要地区 中国 网址  招股资料 每手股数 200 招股价 16.2 上市市值 N/A 香港配售股份数目 3 1736800(5.00%) 保荐人 中国国际金融香港证券有限公司 包销商 农银国际证券有限公司 中银国际亚洲有限公司 中国国际金融香港证券有限公司 兴证国际融资有限公司 华安证券（香港）经纪有限公司 老虎证券（香港）环球有限公司 浙商国际金融控股有限公司 收款银行 银行 地区 分行 中国建设银行(亚洲)股份有限公司 eIPO  孖展供应 只供参考 暂时没有相关资料。 机构性投资者 只供参考 名称 类别 总额 合肥建精东投基石投资有限公司 公司 港元111.45百万 行业相关公司十日表现 公司名称 [...] 稳中一手 晶存科技 712.9 0.3% 1200手 保济元和ＴＣＭ 3,007.3 1.0% 4000手 坦博尔 292.8 10.0% 800手 酷芯 4,514.7 1.0% N/A 同期新股 公司名称 上市日期 行业 芯天下 2026/12/30 半导体产品及设备 精实测控 2026/12/30 电子设备与仪器 曦华科技 2026/12/30 电子元件 昆仑新材 2026/12/29 电池产品 保荐人过往表现 保荐人 公司 首日表現 1 累计表现 中国国际金融香港证券有限公司 、 海通国际资本有限公司 曦智科技－Ｐ +383.620% -10.098% 中国国际金融香港证券有限公司 诺比侃 +363.750% -96.225% 国信证券(香港)融资有限公司 、 中国国际金融香港证券有限公司 欢创科技 +265.680% +73.662% 星展亚洲融资有限公司 、 中国国际金融香港证券有限公司 真健康医疗－Ｂ +216.960% -72.187% 1.首日表现以\[(首日收市价-招股价)/招股价] \100%计算,招股价和首日收市价不会因送股和拆细而作出调整。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                aastocks
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="business">
+        <a href="https://dongkunming.com/news" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://dongkunming.com/og.jpg" 
+                 alt="AI 雷达 · 造物所 AI · 造物所 AI" 
+                 loading="lazy">
+            <div class="news-tag tag-business">技术</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">AI 雷达 · 造物所 AI · 造物所 AI</h3>
+            <p class="news-summary"># 一份活的 AI 雷达
+## 今天的 AI 动态
+### 今天
+AI硬件IT之家14:09
+
+#### 算力需求倍数级增长：华为乾崑智驾 2026 年将 80 亿研发费用投入云端训练与算力
+
+IT之家 12 月 24 日消息，华为智能汽车解决方案 BU 官方微博昨日发布视频披露了一组数据：2026 年， 华为乾崑智驾将 200 亿研发投入中的 80 亿投入云端训练与算力 。
+
+具身智能钛媒体13:40
+
+#### 人形机器人进厂，自动化设备榜前十有五家工控企业
+
+79家公司的ESG-V综合评级为AA级3家、A级11家、BBB级18家、BB级16家、B级22家、CCC级7家、CC级1家。怡合达、汇川技术和博实股份分列前三，分别来自其他自动化设备、工控设备和机器人三个领域。
+
+AI硬件cnBeta13:31
+
+#### 台积电先进制程产能利用率升至97% AI需求推动2027年晶圆涨价
+
+AI数据中心竞相扩张，正在给台湾晶圆代工业带来供应紧张。最新估算显示，台积电整体产能利用率已升至97%，台湾晶圆代工业整体利用率也已超过90%。
+
+大模型cnBeta13:29 [...] 大模型cnBeta08:37
+
+#### “女儿”小模型的诗歌是中文 OpenAI员工加班赶工披露智能体事件细节
+
+童话里的机器生出人心，多半要等一道闪电，或者一场暴风雪。现实里的版本要潦草得多。还记得前几天OpenAI闹得轰轰烈烈的智能体办婚礼事件吗，今天OpenAI终于公布了完整报告。
+
+AI硬件cnBeta08:36
+
+#### AI改变韩国这一年：芯片员工奖金有望超45万美元 大学热门专业66人抢一个名额
+
+12月24日，据美国消费者新闻与商业频道（CNBC）报道，2026年，AI浪潮几乎席卷了韩国社会的各个角落。
+
+AI硬件cnBeta08:36
+
+#### 英伟达文件披露内部岗位底薪 工程师底薪最高达43.1万美元
+
+美国劳工部最新公开的H-1B签证申报文件显示，芯片制造商英伟达（NASDAQ： NVDA）为美国本土核心技术与管理岗位开出了高额基本年薪。
+
+大模型cnBeta08:33 [...] 大模型IT之家08:14
+
+#### 豆包工作升级“工作台”：营销、游戏、金融、短剧等上新
+
+IT之家 12 月 24 日消息，豆包工作今日宣布升级“工作台”功能， 新增可视化操作面板 ，上手更简单。
+
+具身智能雷科技08:13
+
+#### 瑞声科技盘中再涨超8%，OpenAI、苹果等机器人项目预期落地
+
+2026年底开始进入量产阶段。
+
+具身智能量子位08:09
+
+#### 马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付
+
+AI硬件IT之家08:07
+
+#### 英伟达 H-1B 签证基本薪资曝光，部分软件工程师与 AI 研究员超 40 万美元
+
+IT之家 12 月 24 日消息，当地时间 12 月 23 日，据 Business Insider 分析美国劳工部 H-1B 签证申报文件，英伟达披露了各岗位基本年薪区间：部分软件工程师与研究人员底薪超过 40 万美元…
+
+AI产品IT之家07:53</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                dongkunming
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="business">
+        <a href="https://www.youtube.com/watch?v=8QrhDkb5a5o" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://i.ytimg.com/vi/8QrhDkb5a5o/hqdefault.jpg" 
+                 alt="【实战篇】279｜1997年经济低谷，艾迪反而闯上海成功了：为什么今天却不建议年轻人年底找工作？｜斯嘉丽的小生意经济学" 
+                 loading="lazy">
+            <div class="news-tag tag-business">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">【实战篇】279｜1997年经济低谷，艾迪反而闯上海成功了：为什么今天却不建议年轻人年底找工作？｜斯嘉丽的小生意经济学</h3>
+            <p class="news-summary"># 【实战篇】279｜1997年经济低谷，艾迪反而闯上海成功了：为什么今天却不建议年轻人年底找工作？｜斯嘉丽的小生意经济学
+上一篇，我们讲了艾迪1997年冬天扛着一台台式电脑来到上海，挤进亭子间，最终找到外企工作的经历。
+但有意思的是，当年在经济低谷中成功闯上海的艾迪，如今却不赞成年轻人年底来上海找工作。
+为什么同样是经济环境不好，1997年值得闯上海，今天却未必适合？
+本期，艾迪从自己的亲身经历出发，讲讲两个时代就业环境的巨大变化。
+本期主要内容：
+• 1997年房地产行业从高峰转向调整，艾迪为什么放弃房地产专业，转而自学计算机？
+• 当年经济低迷，为什么整个社会依然对外开放和外企充满期待？
+• 今天的经济环境与1997年有什么不同？为什么不能简单认为经济已经触底？
+• 从招聘会现场递简历，到今天网上投递上千份简历没有回音，求职方式发生了什么变化？
+• 为什么没有反馈的求职过程，可能让年轻人逐渐失去自信？
+• 两代人的成长环境不同，今天的年轻人究竟还需要怎样的求生能力？
+• 不把希望全部寄托在求职上，普通人还能怎样主动寻找机会？ [...] 艾迪认为，1997年自己闯上海成功，并不是因为赶上了一个所谓的求职黄金季节，而是因为他提前判断了计算机技术的价值，主动学习，并为寻找机会做好了准备。
+真正重要的不是年底还是年后，而是你有没有值得拿出来的能力，有没有主动寻找机会的意识。
+今天的年轻人不必重复上一代人的吃苦经历，但需要建立面对变化的能力。与其一直等待别人选择自己，不如开始学习、实践，尝试解决真实的问题。
+你认为今天年轻人找工作最大的困难是什么？是岗位减少、招聘方式变化，还是缺少真正值得投入的机会？
+欢迎在评论区分享你的看法。
+- Author: 斯嘉丽的小生意经济学
+- Channel: 
+- Subscribers: 348
+- Published: 2026-12-25 [...] 
+
+## Related
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+- 
+-</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                youtube
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="business">
+        <a href="https://www.zhanlaile.com/exhibition/luan-an-tuan-jia-bo-hui-20261225-aba4b38ec6" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.zhanlaile.com/share-images/2a61af262736095abba39bfd8b92073c8ffdd79f34f723210467d5a28ddd2785.jpg?mv=20261117" 
+                 alt="六安安团家博会（2026年12月·六安） - 展来了" 
+                 loading="lazy">
+            <div class="news-tag tag-business">技术</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">六安安团家博会（2026年12月·六安） - 展来了</h3>
+            <p class="news-summary">六安安团家博会
+
+家博会即将开展公众开放
+
+# 六安安团家博会
+
+开展日期
+
+至
+
+城市与场馆
+
+安徽 六安 · 六安市体育中心
+
+详细地址
+
+六安市体育中心
+
+参观登记
+
+可提交登记，入场资格需确认
+
+## 导航到展会场馆
+
+六安市体育中心
+
+六安市体育中心
+
+选择地图应用打开
+
+建议出发前再次确认展馆位置
+
+六安安团家博会排期为2026.12.25 — 12.28，共4天（含开展日和闭展日）。
+
+本届举办地点为安徽 · 六安 · 六安市体育中心。展会登记地址为六安市体育中心。
+
+可导入 Outlook、苹果日历、谷歌日历。
+
+本届记录的展期是2026.12.25 — 12.28，地点为六安六安市体育中心。
+
+本展收录的观众类型为公众开放。是否需要预约、携带证件或符合年龄要求，还应结合本届入场要求核对，公众开放并不等于无需登记。
+
+本页提供平台意向登记。提交成功只表示平台收到本展的参观或咨询意向，并不等于审核通过、出票或取得入场资格；请保存登记查询码，按本展后续审核及入场安排办理。
+
+暂时无法加载，请稍后再试
+
+展来了为第三方展讯信息及咨询服务平台
+
+微信扫一扫，分享给好友</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                zhanlaile
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+        </div>
+      </section>
+    
+      <section class="category-section" id="web3">
+        <div class="category-header">
+          <div class="category-title">
+            <span class="category-icon">⛓️</span>
+            Web3
+          </div>
+          <span class="category-count">8 条</span>
+        </div>
+        <div class="news-grid">
+          
+      <article class="news-card" data-category="web3">
+        <a href="https://www.panewslab.com/zh" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://uploads.panewslab.com/14148f73-607d-41e1-8a21-f180b500f39e" 
+                 alt="PANews - 区块链、AI、机器人与全球市场资讯 | PANews" 
+                 loading="lazy">
+            <div class="news-tag tag-web3">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">PANews - 区块链、AI、机器人与全球市场资讯 | PANews</h3>
+            <p class="news-summary">阿联酋国家安全顾问塔赫努恩支持的实体将其持有的World Liberty Financial 49%股份捐给美国新设慈善信托，由前民主党参议员哈金监管。该投资于2025年就职日前四天以5亿美元买入，特朗普披露获利2.63亿美元。
+
+比特币财库飞轮失灵：2027 大考将至，谁先撑不住？
+
+Strategy上周斥资3.283亿美元回购优先股，仅用6830万美元买币，行业主线从增持转向守住资产负债表。十家上市财库企业中八家市值低于其比特币持仓，业内人士预计2027年将出现折价并购潮。
+
+马斯克压哨交车，竟然是为了让顶流博主剃光头？
+
+视频
+
+全球首位私人买家收到特斯拉 Cybercab，该车无方向盘、无驾驶员，自行驶至家门口。交车视频发出不到半小时，拥有两千万粉丝的科技博主MKBHD晒出一把金色电动推子，两件事背后是马斯克惦记两年的赌局。
+
+视频
+
+Meme日报，一图了解过去24小时热门Meme（2026.12.24） [...] 「」摩洛哥审议首部加密资产监管法案
+
+「」港股实行半日交易「」美国公布截至12月19日当周初请失业金人数 「」Monad（MON）解锁约9.92亿枚代币，价值约830万美元 「」Plasma（XPL）解锁约2.28亿枚代币，价值约1035万美元 「」ChainOpera AI（COAI）解锁约1955万枚代币，价值约340万美元
+
+行业要闻
+
+市场热点
+
+精选读物
+
+NancyZenPA荐读PA宏观独角兽挖掘机
+
+### 后量子时代：加密世界的安全大考
+
+量子FUD持续发酵，沉睡多年的BTC巨鲸接连苏醒，市场对比特币底层密码学安全的担忧再度升温。当量子计算逼近，加密世界赖以生存的安全防线是否依然牢固？从BTC潜在风险到后量子密码学布局，一场关乎加密资产安全的硬仗正在开启。
+
+### 年终特辑：回望2026，寻找2027新机会
+
+梳理过去一年的行业重大事件、市场波动与叙事变迁，复盘年度关键词，洞察行业发展脉络；汇集行业观点与前沿洞察，探寻2027年的潜在趋势、创新方向与市场新机遇。 [...] 
+
+# Robinhood入局L2：网红券商的链上实验
+网红券商Robinhood携自建L2跨界入局公链赛道，正成为争夺链上流动性与市场注意力的一匹黑马。
+
+### 共识博弈：预测市场的策略研究
+
+探讨预测市场前沿趋势，拆解热门事件的交易策略。本专题涵盖宏观数据分析、平台机制解析与硬核实战案例，旨在帮助读者理解群体智慧与概率博弈，提升在各类预测市场中的决策精准度与风险管理能力。
+
+### RWA：万亿级的现实资产，将成为加密市场的下一个增量引擎？
+
+被视为加密市场的下一个增长引擎的RWA正在升温，面对万亿级资金体量，币安、高盛等大机构正在布局。
+
+RWA：万亿级的现实资产，将成为加密市场的下一个增量引擎？
+
+### 年终特辑：回望2026，寻找2027新机会
+
+梳理过去一年的行业重大事件、市场波动与叙事变迁，复盘年度关键词，洞察行业发展脉络；汇集行业观点与前沿洞察，探寻2027年的潜在趋势、创新方向与市场新机遇。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                panewslab
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="web3">
+        <a href="https://blockweeks.com/view/358743" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://blockweeks.com/wp-content/uploads/2026/12/%E5%B1%B1%E5%AF%A8%E5%B8%81%E5%A4%A7%E9%80%83%E6%9D%80%EF%BC%9A%E4%BA%A4%E6%98%93%E6%89%80.jpeg" 
+                 alt="山寨币大逃杀：交易所掀起下架潮，ETF沦为“僵尸基金” -区块周刊BlockWeeks" 
+                 loading="lazy">
+            <div class="news-tag tag-web3">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">山寨币大逃杀：交易所掀起下架潮，ETF沦为“僵尸基金” -区块周刊BlockWeeks</h3>
+            <p class="news-summary">作者：Nancy，PANews
+
+市场苦等的山寨季迟迟没有到来，山寨币市场却已迎来了一场残酷的淘汰赛。
+
+从交易所接连下架，到ETF产品陆续清盘，曾经支撑山寨币估值的市场叙事与流动性正在逐渐瓦解。属于山寨币的流动性寒冬，早已全面开启。
+
+### 币安一年下架53个代币，交易所掀起清退潮
+
+山寨币的大逃杀正在加速开启。
+
+据NewCoinListings.com统计，2026年币安现货年内下架币种已达约53个，超过2025年全年的约41个。其中，41个项目曾被打上观察标签。
+
+观察标签一直被视为币安下架风险的重要预警信号。历史数据显示，在已经结束观察标签状态的138个代币中，有130个最终被币安下架，下架率高达94.2%。从被打上观察标签到最终下架，时间中位数为76天。换句话说，一旦进入观察名单，项目距离退出币安现货市场，可能只剩下一个倒计时。
+
+山寨币大逃杀：交易所掀起下架潮，ETF沦为“僵尸基金” [...] 从清退节奏来看，币安今年上半年的下架力度更大，共有31个项目被宣布下架，占全年已统计下架数量的58.5%，平均不到6天就有一个项目出局；下半年则有22个项目被清退，占比41.5%，平均下架间隔也拉长至约8天。
+
+对于这些代币而言，被交易所下架远不只是少了一个交易入口。失去币安这样的头部流动性池，意味着交易深度可能迅速萎缩，持仓者也将面临更高的退出成本。NewCoinListings.com数据显示，今年遭币安下架的代币，在公告发布后的7日内平均跌幅达41.9%，部分代币跌幅更为惨烈。
+
+这场清退潮几乎覆盖了以往牛市周期的热门叙事，涉及公链、DeFi、GameFi、元宇宙、存储、社交以及Meme等多个赛道。其中不乏曾经风光一时的明星项目，包括Polkadot生态项目Moonbeam和Moonriver、去中心化存储项目Storj、元宇宙平台Highstreet、链游项目Aavegotchi，以及Meme币PNUT等。这些项目大多曾在各自赛道拥有一定知名度，部分甚至是特定市场周期中的明星标的。 [...] 
+# 流动性在退潮，市场信心也在瓦解
+项目基本面的缺失，直接反映在代币价格表现上。CryptoQuant分析师Darkfost指出，在其统计的111种山寨币中，有85种较2026年2月以来的最高收盘价下跌超过50%，跌幅中位数达到57.7%，明显高于比特币同期46.4%的跌幅。
+
+即便项目试图通过回购托底，也未必能够扭转价格颓势。据Blockworks统计，今年回购金额排名前十的加密协议累计投入11.7亿美元用于代币回购，但其中仍有6个协议的代币价格在年内下跌。最终实现年内上涨的仅有Hyperliquid、Raydium、Pump.fun和GEODNET四个项目。这也说明，回购只能提供阶段性买盘，如果协议收入、用户增长和生态活跃度没有同步改善，回购就很难成为支撑代币长期表现的有效手段。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                blockweeks
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="web3">
+        <a href="https://www.instagram.com/reel/DhU2t7_g_MR" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://picsum.photos/seed/我要把财经IP主播打造成流量明星孵化 - Instagram/600/400" 
+                 alt="我要把财经IP主播打造成流量明星孵化 - Instagram" 
+                 loading="lazy">
+            <div class="news-tag tag-web3">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">我要把财经IP主播打造成流量明星孵化 - Instagram</h3>
+            <p class="news-summary">Web3规则已变，这五个趋势提前布局Web3的发展正在改变原有的商业规则。从技术创新到数字资产，从生态建设到实际应用，新的趋势不断涌现。 面对变化，重要</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                instagram
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="web3">
+        <a href="https://www.conferenceineurope.org/event-gsbcdar-new-york-usa-dec-2026-2972673" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.conferenceineurope.org/images/europe.webp" 
+                 alt="Global Summit on Blockchain Credentials & Digital Academic Records (GSBCDAR) 2026 | New York" 
+                 loading="lazy">
+            <div class="news-tag tag-web3">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">Global Summit on Blockchain Credentials & Digital Academic Records (GSBCDAR) 2026 | New York</h3>
+            <p class="news-summary"># About the Conference
+Join scholars and practitioners at the upcoming international conference focusing on blockchain technology's impact on academic credentials and digital records. The event invites participants to engage in discussions on the latest research, technological advancements, and practical applications in the field. Expected topics include data security, interoperability, and case studies on blockchain adoption in educational institutions. [...] 
+# Frequently Asked Questions
+## When and where is Global Summit on Blockchain Credentials & Digital Academic Records (GSBCDAR) held?
+It takes place on Thursday, December 24, 2026 to Friday, December 25, 2026 in New York, New York, USA.
+
+### What is the abstract submission deadline?
+
+The abstract deadline is November 27, 2026. This deadline has passed; check the official website for late submissions. [...] 
+# Similar Conferences
+- International Conference on Blockchain, Digital Assets and Financial Systems (ICBDAFS) · Santa Clara, USA
+- International Conference on Blockchain-Enabled Scientific Data Management (ICBSDM) · San Francisco, USA
+- International Conference on Blockchain and Smart Governance (ICBSG) · Washington-DC, USA</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                conferenceineurope
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="web3">
+        <a href="https://www.blockchain-council.org/zh-cn/unlimited-learning-subscription/checkout?plan=unlimited-blockchain" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://picsum.photos/seed/Unlimited Learning Subscription - 全面访问通行证/600/400" 
+                 alt="Unlimited Learning Subscription - 全面访问通行证" 
+                 loading="lazy">
+            <div class="news-tag tag-web3">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">Unlimited Learning Subscription - 全面访问通行证</h3>
+            <p class="news-summary">包含涵盖区块链和加密货币的所有课程：. 了解区块链; 加密货币与数字资产; 区块链商业应用; 区块链开发; Web3 与元宇宙. 采用256-bit SSL 加密保护. 经Blockchain Council</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                blockchain-council
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="web3">
+        <a href="https://www.coinbase.com/en/predictions/event/KXSCFI-26DEC25" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://images.ctfassets.net/o10es7wu5gm1/53W1iBRuvblDkmUKpJuvzM/0a6308a3139a35d2ee788f9d46b2c1d0/CA.png" 
+                 alt="Coinbase Canada - Buy & Sell Bitcoin, Ethereum, and more, Securely" 
+                 loading="lazy">
+            <div class="news-tag tag-web3">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">Coinbase Canada - Buy & Sell Bitcoin, Ethereum, and more, Securely</h3>
+            <p class="news-summary"># Buy. Sell. Trade. Trust.
+Coinbase is the most trusted¹ crypto exchange to buy, sell, and manage crypto. Canadian users can now add cash for free with Interac e-Transfer and Electronic Funds Transfer (EFT), or buy directly with PayPal.
+
+Coinbase logo spinning to canada leaf [...] 
+## Get more out of crypto with one membership
+Zero trading fees, boosted staking rewards, priority support, and more.
+
+## The most trusted cryptocurrency exchange
+
+Millions of users trust us, and so can you. The proof is in our platform:
+
+### The largest public crypto company
+
+In April 2021, Coinbase became the largest publicly traded crypto company in the world. That means we operate with more financial transparency, and make our financial statements available each quarter. [...] 
+### Built for Canadians
+\ Content is for informational purposes and is not investment advice. This is not a recommendation to buy or sell a particular digital asset or to employ a particular investment strategy. Crypto prices shown are for the period from June 4th 2024 through June 4th 2025.</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                coinbase
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="web3">
+        <a href="https://x.com/SunspotAlgo/with_replies" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://picsum.photos/seed/Replies by 太阳黑子(@SunspotAlgo) / X/600/400" 
+                 alt="Replies by 太阳黑子(@SunspotAlgo) / X" 
+                 loading="lazy">
+            <div class="news-tag tag-web3">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">Replies by 太阳黑子(@SunspotAlgo) / X</h3>
+            <p class="news-summary">$BTC 的“圣诞行情”，过去11 年（12 月24 日收盘到1 月2 日收盘）一共5 涨6 跌，中位数-1.0%，基本是抛硬币。 最猛的是2020 年，涨35.9%；2016 年涨13.5%。最惨是2021</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                x
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="web3">
+        <a href="https://linux.do" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://cdn3.ldstatic.com/original/4X/c/c/d/ccd8c210609d498cbeb3d5201d4c259348447562.png" 
+                 alt="LINUX DO - 新的理想型社区" 
+                 loading="lazy">
+            <div class="news-tag tag-web3">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">LINUX DO - 新的理想型社区</h3>
+            <p class="news-summary">&lt;td class="main-link" itemprop='itemListElement' itemscope itemtype=' &lt;meta itemprop='position' content='11'&gt; &lt;span class="link-top-line"&gt; &lt;a itemprop='url' href=' class='title raw-link raw-topic-link'&gt;多agent同台竞技 &amp; claude规划codex执行antigravity审核！受够给Agent当搬运工了，2000亿token开源Cyberslots，躺着就把工作做完了！&lt;/a&gt; &lt;/span&gt; &lt;div class="link-bottom-line"&gt; &lt;a href='/c/develop/4' class='badge-wrapper bullet'&gt; &lt;span class='badge-category-bg' style='background-color: [...] &lt;/td&gt; &lt;td class="views"&gt; &lt;span class='views' title='views'&gt;3633&lt;/span&gt; &lt;/td&gt; &lt;td&gt; December 25, 2026 &lt;/td&gt; &lt;/tr&gt; &lt;tr class="topic-list-item"&gt; &lt;td class="main-link" itemprop='itemListElement' itemscope itemtype=' &lt;meta itemprop='position' content='12'&gt; &lt;span class="link-top-line"&gt; &lt;a itemprop='url' href=' class='title raw-link raw-topic-link'&gt;【2026.12.25验证可行】X 账号冻结申诉似乎有新的方案了（走人工审核的方法）&lt;/a&gt; &lt;/span&gt; &lt;div [...] class="avatar" title='histore - Original Poster' aria-label='histore - Original Poster'&gt; &lt;/a&gt; &lt;a rel='nofollow' href=" class=""&gt; &lt;img width="25" height="25" src="/user\_avatar/linux.do/jackyqiu/25/1030951\_2.png" class="avatar" title='IsNot - Frequent Poster' aria-label='IsNot - Frequent Poster'&gt; &lt;/a&gt; &lt;a rel='nofollow' href=" class=""&gt; &lt;img width="25" height="25" src="/user\_avatar/linux.do/nebula1/25/417378\_2.png" class="avatar" title='Nebula1 - Frequent</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                linux
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+        </div>
+      </section>
+    
+      <section class="category-section" id="health">
+        <div class="category-header">
+          <div class="category-title">
+            <span class="category-icon">🏥</span>
+            医疗健康
+          </div>
+          <span class="category-count">8 条</span>
+        </div>
+        <div class="news-grid">
+          
+      <article class="news-card" data-category="health">
+        <a href="https://www.21jingji.com/channel/healthnews" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://static.21jingji.com/web_fed/images/logo.png" 
+                 alt="新健康_医药医疗与大健康产业报道 - 21经济网" 
+                 loading="lazy">
+            <div class="news-tag tag-health">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">新健康_医药医疗与大健康产业报道 - 21经济网</h3>
+            <p class="news-summary">仅用于判断是否继续拓展项目
+
+1小时前 韩利明
+
+实现民生保障与企业发展的双赢
+
+2小时前 韩利明
+
+上市首年便顺利通过医保谈判
+
+2026-12-17 韩利明
+
+小核酸竞争重心转向肝外精准递送。
+
+2026-12-16 季媛媛
+
+大多数人感染后能自行好转
+
+2026-12-15 韩利明
+
+阿斯利康以112亿美元收购Rhythm，聚焦MC4R通路罕见肥胖，补足GLP-1无法覆盖的患者缺口
+
+2026-12-15 季媛媛
+
+科伦的创新发展正处于加速推进阶段
+
+2026-12-15 韩利明
+
+\ST棒杰面临“保壳”之旅。
+
+2026-12-15 朱艺艺
+
+ASH 2026上，中国血液创新实现质变：口头报告破百（101篇），居全球第二。
+
+2026-12-15 季媛媛
+
+可面向生物健康、电子健康类产品推出专项认证，核心是先守住安全底线，类似保健食品的“蓝帽子”，给健康电子产品一个专属标识。
+
+2026-12-14 闫硕
+
+转变患者健康观念与行为、补齐基层服务能力同样重要。
+
+2026-12-12 闫硕
+
+长期反复感染可增加胆管癌风险
+
+2026-12-12 韩利明 [...] 
+
+结核防治的“最后一公里”是综合性难题
+
+2026-12-11 韩利明
+
+守住医保基金平稳运行
+
+2026-12-11 韩利明
+
+集采筑基、创新拓界，科伦仿创结合行至何处？
+
+暂无疫苗和特效药，人偏肺病毒来势汹汹！全人群普遍易感
+
+2027年养老金继续涨 背后什么信号？|财经早察
+
+扫描二维码下载  
+21财经APP
+
+扫描二维码关注  
+微信公众号
+
+扫描二维码关注  
+微博
+
+扫描二维码关注  
+抖音
+
+扫描二维码关注  
+BiliBili
+
+扫描二维码关注  
+今日头条
+
+扫描二维码关注  
+百家号
+
+扫描二维码关注  
+快手</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                21jingji
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="health">
+        <a href="https://www.abbisko.com/cn" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.abbisko.com/cn/static/web/images/logo.png?v=v9" 
+                 alt="上海和誉生物医药科技有限公司" 
+                 loading="lazy">
+            <div class="news-tag tag-health">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">上海和誉生物医药科技有限公司</h3>
+            <p class="news-summary">首页 关于我们 管理团队 投资者 SAB 投资者关系 公告及通函 财务报告 上市文件 投资者日历 网络直播及演示文稿 公司治理 股票信息 投资者关系联络 科学 研究领域 研发管线 合作伙伴 新闻媒体 新闻资讯 媒体报道 招贤纳士 招聘职位 联系我们 EN 满足中国及全球患者 未获满足的医疗需求 我们致力于发现及开发 我们致力于发现及开发 创新且差异化的药物 创新且差异化的药物 和誉医药秉承国际新药开发的理念与标准，聚焦小分子药物，深耕肿瘤精准治疗与肿瘤免疫治疗，并逐步扩展至非肿瘤治疗领域及其他技术路线。 其自主研发的创新药匹米替尼已在中国和美国等多个国家获批上市，其余数十款候选药物目前处于临床开发阶段。 了解更多 产品管线 和誉医药以小分子药物研发为核心，深耕肿瘤精准治疗与免疫治疗赛道，并逐步拓展至非肿瘤领域，持续构建强大的创新产品管线组合。 [...] 了解更多 Learn More 新闻 & 媒体 新闻 ASH 2026丨和誉医药匹米替尼治疗cGvHD II期研究成熟随访结果亮相口头报告 2026年12月15日，上海和誉生物医药科技有限公司（以下简称“和誉医药”，港交所代码：02256）今日宣布，公司自主研发的口服、高选择性集落刺激因子1受体（CSF-1R）小分子抑制剂匹米替尼（pimi... 喜报丨和誉医药匹米替尼入选2026中国价值新药优秀案例 2026年12月11日，在由中国医药工业信息中心和上海市生物医药技术研究院联合主办的价值新药创新大会上，上海和誉生物医药科技有限公司（以下简称“和誉医药”，港交所代码：02256）自主研发的创新药贝捷迈... 喜报丨和誉医药荣获“最具社会责任上市公司”和“最佳PR团队”两项大奖 2026年12月8日，在第十一届智通财经资本市场年会暨上市公司颁奖盛典上，上海和誉生物医药科技有限公司（以下简称“和誉医药”，港交所代码：02256）凭借在企业社会责任及品牌传播领域的突出表现，荣获“最... [...] 媒体 上海证券报：和誉医药ABSK043联合戈来雷塞Ⅱ期临床完成剂量扩展阶段首例给药 上证报中国证券网讯（记者 王墨璞嘉）11月30日，和誉医药宣布，公司在研口服小分子PD-L1抑制剂ABSK043（lumipodlin）与艾力斯KRAS G12C抑制剂枸橼酸戈来雷塞片联合，用于KRAS... FT中文网/咏竹坊：和誉医药首款自研药在美获批 首笔销售将触发2,000万美元付款 和誉自主研发的匹米替尼的全球商业化权益已经授权给德国默克，和誉可按净销售额收取两位数比例的分成重点：• 和誉今年上半年约96%的收入来自匹米替尼授权，期内由盈利转为亏损1.93亿元• 公司已与礼来签订新... 嵇靖博士登上AsiaInsightsCare杂志“2025年亚洲医疗行业最具影响力首席医学官”封面报道 近日，和誉医药首席医学官嵇靖博士登上AsiaInsightsCare杂志“2025年亚洲医疗行业最具影响力首席医学官（Asia’s Most Influential Chief Medical Offi...</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                abbisko
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="health">
+        <a href="https://www.cls.cn/detail/2551959" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://image.cls.cn/images/20261203/MIr1w934o1_1270x1032.png" 
+                 alt="金水宝制药获评“2026年度大健康影响力企业”" 
+                 loading="lazy">
+            <div class="news-tag tag-health">技术</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">金水宝制药获评“2026年度大健康影响力企业”</h3>
+            <p class="news-summary">```
+金水宝制药相关负责人表示，将继续以“精研济世良药惠民”为使命，在大健康领域开拓创新，推动中医药传承创新成果惠及更广泛人群。
+```
+ [...] 12月1日至2日，由《中国经营报》主办的“稳驭大势 质领潮头——2026中国企业竞争力年会”在北京召开。“2026中经医药大健康产业优秀案例”在同期举办的“大机遇 新风口——2026中经医药大健康暨投资者论坛”上揭晓，聚焦中医药、生物医药、AI制药与医疗前沿疗法等大健康关键领域，旨在发掘具有创新和行业价值的标杆。金水宝制药入选该案例，获评“2026年度大健康影响力企业”。
+
+image
+
+金水宝制药成立于1992年，产品覆盖药品、保健品、健康食品，形成以金水宝、黄氏、九华为代表的“黄金”产品矩阵。核心产品金水宝的科研起点可追溯至1972年，中国医学科学院药物研究所团队从青海化隆天然冬虫夏草样本中分离出Cs-4优良菌株；1987年，金水宝胶囊成为新中国首个国家一类新中药，实现天然冬虫夏草人工替代的历史性突破；2000年收载入《中国药典》，成为药典收录的首个人工虫草制剂；2018年纳入《国家基本药物目录》。黄氏响声系列源自三百年喉科经典名方，通过生产工艺数字化、智能化改造推动古方焕新。 [...] 在创新与智造方面，企业依托自建的研发矩阵，承担国家重大专项，联合17家科研院所攻关智能制造关键技术；以金水宝为蓝本开展的相关研究获国家科技进步奖二等奖。质量端建立覆盖“源头菌种—生产制造—终端临床”的全生命周期质控体系，产品批次稳定性达99.8%。
+
+上市近四十年来，金水宝在降低蛋白尿、改善肾小管功能等方面积累临床证据，广泛用于呼吸系统疾病、肾脏病等疾病治疗，并加速向OTC零售终端延伸。2026年5月，金水宝片获评“中药现代化三十年示范品种”；同年8月，金水宝获西普金奖“2026健康中国·品牌榜”。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                cls
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="health">
+        <a href="https://sz.ifeng.com/c/8z7QXU8LQ1P" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://x0.ifengimg.com/ucms/2026_52/55C57397CBAA055F64DDD973AE31A20673D9672E_size245_w800_h448.png" 
+                 alt="【致同咨询行业洞察】创新兑现与出海授权提速，医药产业格局加速重塑_凤凰网" 
+                 loading="lazy">
+            <div class="news-tag tag-health">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">【致同咨询行业洞察】创新兑现与出海授权提速，医药产业格局加速重塑_凤凰网</h3>
+            <p class="news-summary">对外授权与药械创新全面突破
+
+2026年前三季度，中国医药创新延续“历史最佳”态势（国家药监局7月13日、9月14日，国家发改委11月3日发布）：
+
+1、对外授权（BD出海）：前三季度约1300亿美元，已达2025年全年水平
+
+上半年81笔、约1100亿美元；前三季度累计156起、约1300亿美元，首付款74亿美元已超2025全年（70亿美元），Q3单季首付23亿美元、同比+27%；涉及肿瘤、代谢、免疫、神经等10个治疗领域，受让方来自20个国家和地区；出海正从“签约期”迈入“业绩兑现期”（三季报海外授权款集中入账）。
+
+2\. 创新药审批：上半年38个1类创新药获批、新靶点新机制全部国产；截至11月中旬年内已批准一类创新药69个（含15个首创药，2个全球同步申报中国首批上市）
+
+截至6月底共批准药品上市注册申请2318件，其中“全球新”创新药38个（20个化学药、17个生物制品、1个中药）；11个新靶点、新机制药品全部为自主研发的国产创新药（2025年批准的11个中仅4个国产，占比不到一半），国产创新药研发质量与效率明显提升。 [...] 标志性突破：我国首款自主研发放射性诊断药物（打破近30年空白）、全球首个治疗鼻咽癌的ADC、全球首个治疗实体瘤的CAR-T获批；一款国产静脉麻醉创新药获FDA批准上市（2020年12月已在国内率先获批）。
+
+3\. 创新医疗器械：42个获批，多个“全球首款”
+
+1-6月批准第三类医疗器械1595个，其中创新医疗器械42个，包括全球首个植入式脑机接口医疗器械、全球首款自膨式单铆可降解房间隔缺损封堵器等；“植入式无线脑机接口”“超高剂量率电子射线放射治疗系统”纳入“全球新”绿色通道。
+
+研发底座：我国在研新药数量约占全球30%、位列全球第二；2025年临床试验总量首次突破5000项（新药临床2997项、占比57.5%），医药产业创新效率居世界前列。
+
+展望2026年下半年及未来行业发展，三大主线值得关注：
+
+支付端扩容与集采新规全面执行：商保目录扩容至28种、与医保衔接通道首次打通，双通道处方流转打通“最后一公里”；第十二批集采8月公布中选结果、11月起陆续执行（江西、辽宁先行，周期至2029年底），仿制药竞争格局加速出清，头部仿制药企业规模优势固化。 [...] MNC本土化与国产替代深化并行：MNC“在中国，为全球”产能布局深化（GE全球销售的每3台CT中有2台在中国生产）；国产替代加速（心脏支架、血液灌流器国产替代率80%、90%）；司美格鲁肽中国核心专利已于2026年3月到期、已有10家企业申报上市，GLP-1市场格局面临重塑。
+
+License-out 2.0持续放量：石药×阿斯利康（185亿美元）、恒瑞×百时美施贵宝（152亿美元）、信达×辉瑞（105亿美元）、诺和诺德×恒瑞（26亿美元，9月）等交易落地，前三季度总额约1300亿美元、医药魔方预测全年有望超1800亿美元；关注12月18日前美国BCC“受关注生物技术公司”首份清单落地对CXO及出海链的扰动。
+
+（免责声明：此文内容为本网站刊发或转载企业宣传资讯，仅代表作者个人观点，与本网无关。仅供读者参考，并请自行核实相关内容。）</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                ifeng
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="health">
+        <a href="https://www.eurekalert.org/language/chinese/home" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.eurekalert.org/images/logo-footer.svg" 
+                 alt="EurekAlert! EurekAlert! Chinese 優睿科 - 最新消息" 
+                 loading="lazy">
+            <div class="news-tag tag-health">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">EurekAlert! EurekAlert! Chinese 優睿科 - 最新消息</h3>
+            <p class="news-summary">Journal Science
+
+23-Dec-2026 抗体研究新发现有望推动旨在预防细菌元凶所致胃癌的疗法和疫苗 American Association for the Advancement of Science (AAAS) Peer-Reviewed Publication 在两篇新的论文中，科学家设计了能阻断幽门螺杆菌所致炎症和破坏性效应的抗体疗法和疫苗；幽门螺杆菌是一种定植于胃部的细菌，也是全球胃癌的首要病因。他们的研究利用能阻断该细菌与胃黏液层结合能力的抗体，有望满足对缓解胃部炎症并降低胃癌风险疗法的需求。大多数人体内都携带幽门螺杆菌，但该菌通常不会引起症状。然而，在部分人群中，这种细菌会引发慢性炎症状态，逐渐损伤胃黏膜，最终导致严重胃病、出血甚至胃癌的高风险。为满足对新疗法的需求，Jeanna Bugaytsova 和同事研究了在人血清样本中针对幽门螺杆菌的免疫反应。部分样本中含有靶向一种名为 BabA 的蛋白质的 IgG 抗体；该蛋白能使幽门螺杆菌与胃黏膜层结合。这些抗体模拟了 BabA 通常结合的黏膜靶点，并能在体外干扰该菌的附着能力及其致癌表型。 [...] 22-Dec-2026 英矽智能落子宜兴陶都未来科技产业园，揭幕AI驱动的自动化环肽研发平台 InSilico Medicine Business Announcement 近日，由生成式人工智能驱动的生物医药科技公司英矽智能（Insilico Medicine, 3696.HK）宣布，落子江苏宜兴陶都科技产业园并正式揭幕自主建设的自动化环肽基础设施。该基础设施深度融合一站式AI环肽生成与设计引擎Peptide42、自动化多肽实验室LifeStar3，以及研发团队在环肽领域的专精能力，将英矽智能经过验证的AI药物发现能力从小分子进一步拓展至环肽这一新分子实体赛道，加速推进代谢、免疫等高需求领域的创新药物研发。 [...] 22-Dec-2026 磁场能穿透身体，难的是让细胞对它作出应答 Medicine Discovery Peer-Reviewed Publication 磁场穿透组织时衰减很小，这是磁遗传学具有吸引力的重要原因：经工程化改造、能够响应磁场的细胞，无需植入物即可被刺激。本综述按转导机制将该领域分为三类：磁机械机制（颗粒扭矩开启机械敏感通道）、磁热机制（颗粒产热激活热敏通道或启动子）和磁电机制（极化驱动膜去极化），并从可重复性、动力学、可逆性和细胞选择性四方面比较不同平台。 已报道的实例包括：约500 nm的磁扭矩圆盘在20 mT、0.5 Hz的旋转磁场下驱动机械敏感通道Piezo1；15 nm钴掺杂颗粒联合瞬时受体电位锚蛋白1（TRPA1），在果蝇中于500 ms内诱导翅膀伸展；涡旋纳米环联合瞬时受体电位香草酸亚型1（TRPV1）在小鼠中诱导冻结行为，该行为持续至第60天；磁电颗粒驱动封装细胞表达胰岛素，3小时内即可检测到胰岛素。 这些应用涵盖神经调控、代谢调节、再生医学和免疫细胞工程，但目前均处于临床前阶段。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                eurekalert
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="health">
+        <a href="https://www.ylzbzz.org.cn" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.ylzbzz.org.cn/statics/images/2023/logo-2024-1.jpg" 
+                 alt="首页-《医疗装备》杂志社官方网站" 
+                 loading="lazy">
+            <div class="news-tag tag-health">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">首页-《医疗装备》杂志社官方网站</h3>
+            <p class="news-summary">理事会 行业资讯 法规标准 电子期刊 会议培训 投稿平台 专题 关于我们 1 2 3 4 5 投稿系统 本系统为《医疗装备》唯一投稿平台，以方便作者在线投稿、查询、缴费等；《医疗装备》未授权其他任何单位、个人进行网站建设或收稿、收费等行为！ 我要投稿 投稿须知 版权声明 查看已投稿件 专题 《医疗装备》杂志征稿函 《医疗装备》杂志诚挚向全行业相关专业技术人员公开征集高质量学术稿件，编辑部将对来稿安排加急审稿、录用后优先发表。 查看全部 医疗器械 技术创新服务平台 前沿研究 中美欧医疗器械可用性注册审... 12-17 基于电子信息技术的呼吸气体... 12-02 不同检测标准在肺量计校准中... 11-26 过渡片结构夹心式医用超声换... 11-24 一种新型床上胸腔穿刺辅助架... 11-12 一种新型单极冷循环射频导管... 11-10 七种病毒核酸提取（纯化）试... [...] 11-06 查看更多 法规与标准 国家标准解读：GB 4234.1—2026《外科植入物 金属材料 第1部分：锻造不锈钢》 11-05 国家标准解读：GB/T 48030—2026《用于支撑医疗设备的轨道系统》 11-03 行业标准解读：YY/T 1981—2025《放射治疗计划软件 电子束剂量计算准确性要求和试验方法》 10-20 国家标准解读：GB 18280.1—2025《医疗产品灭菌 辐射 第1部分：医疗器械灭菌过程的开发、确认和常规控制要求》 10-16 转发推荐性行业标准解读：YY/T 0648-2025《测量、控制和实验室用电气设备的安全要求 第2-101部分：体外诊断（IVD）医用设备的专用要求》 09-22 国家药监局发布1项脑机接口医疗器械行业标准 09-15 国家药监局发布46项医疗器械行业标准 08-18 查看更多 行业资讯 国家卫生健康委发布“十五五”大型医用设备配置的规划数… 12月16日，国家卫生健康委财务司官网发布《国家卫生健康委关于印发“十五五”大型医用设备配置的规划数量和标准的通知》。 [...] 2026-12-17 国家药监局通报飞行检查情况 近期国家药监局组织检查组对山西弘远医疗科技有限公司、江苏朗生生命科技有限公司、江苏德恒医疗科技有限公司进行飞行检查... 2026-12-17 查看更多 电子期刊 年份: 2026 2025 2024 2026年第21期 中国生物医学工程学会临床医学工程分会会刊 创刊 1987年 刊期 半月刊 主管 北京市药品监督管理局 主办 北京市医疗器械检验研究院 （北京市医用生物防护装备检验研究中心） 编辑出版 《医疗装备》杂志社有限责任公司 邮发代号 2-965 国外代号 SM5039 刊号 ISSN 1002-2376 CN 11-2217/R 定价 15元 过刊查询 中国知网 万方数据库 维普网 超星数字图书馆 博看网 全国临床医学工程学会会刊2 创刊 1987年 刊期 半月刊 主管 北京市食品药品监督管理局 主办 北京市医疗器械检验所 编辑出版 《医疗装备》杂志社有限责任公司( 北京市医疗器械检验所 ) 编委会名誉主任 俞梦孙（院士） 编委会主任 冯国安 邮发代号 2-965 国外代号 M5039 刊号 ISSN 1002-2376</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                org
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="health">
+        <a href="https://bydrug.pharmcube.com/nextpharma/drug/detail/63cfe6cd978c053fdb4c1458bb763bb8" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://vcdn.pharmcube.com/1672301164623_logo-2.svg" 
+                 alt="ByDrug-一站式医药资源共享中心-医药魔方" 
+                 loading="lazy">
+            <div class="news-tag tag-health">技术</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">ByDrug-一站式医药资源共享中心-医药魔方</h3>
+            <p class="news-summary">- 首页
+- 行业报告
+- 医药新闻
+- 医药日历
+- 数据查询
+- 医药政策
+- 博客中心
+- 全球资源链接
+- 一站式全球器械数据情报分析平台
+- 一站式医疗器械信息查询
+资本透视
+
+专利布局
+
+临床试验
+
+医疗器械
+
+登录
+- 最新
+- 药企PPT
+- 财报/招股书
+更多
+
+周榜
+
+月榜
+
+排行
+
+名称
+
+热度
+
+暂无数据
+- 最新
+- 魔方原创
+AI 制药正处在一种新的讨论框架中。 过去十年，它更像少数公司的技术竞赛；2025 年以来，算力、模型与工具的门槛同时下降，AI 开始从少数 AIDD 企业的实验室，走进大量 Biotech 的日常研发。 由动脉网联合HIEA医疗创新生态联盟策划的“AI 制药 2.0”专题，希望呈现这一变化的整体图景：在核酸、分子胶、ADC、多肽与大分子、细胞与基因治疗等不同赛道，中国的 Biotech 如何用自有数据训练自己的模型，如何把 AI 嵌入靶点分析、分子设计、成药性评价、临床与注册的一个个决策节点。
+
+动脉网-最新 [...] 
+
+本轮融资由孚腾资本领投，上海闵行金融投资发展有限公司（闵金投）、个人投资人跟投，以及国际化介入器械上市企业业聚医疗战略跟投。 本次融资达成之际，匠鑫医疗接连迎来里程碑式突破：其自主研发的国内首创“电驱双模式冠脉旋磨系统”（产品名称：一次性使用冠脉旋磨装置）正式获批国家药监局（NMPA）三类医疗器械注册证（国械注准20263012526）；同时，公司与业聚医疗达成了海外技术许可（License-out）合作——业聚医疗锁定了该产品在欧洲、日韩及东南亚等海外市场的生产、注册及商业化权益，匠鑫医疗继续保留中国本土、印度及美国市场权益。 医工交叉破局冠脉钙化，三重创新重构旋磨器械。
+
+了解企业： 业聚医疗
+
+伴随AI的快速迭代，健康咨询已是当下医疗大模型的能力标配。 现有的医疗AI，尚不具备真正的全生命周期服务患者能力。 近日，中国平安发布的专业医疗健康服务品牌“北大国际医生”或能破解上述难题。
+
+TrialiCube 原创
+
+Copyright© 2015-2026 PHARMCUBE All Rights Reserved [...] 备案号: 沪ICP备2024080838号-7 备案图标 沪公网安备31011502401367号
+
+互联网药品信息服务资格证书编号：(沪)-经营性-2024-0212
+
+魔方智选
+
+邮件版订阅推送
+
+更省心的资讯获取方式
+
+立即订阅</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                pharmcube
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="health">
+        <a href="https://www.roche.com.cn/innovation/process" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://assets.roche.com/f/249469/1440x900/4892dbe96d/innovation-process-teaser.jpg" 
+                 alt="罗氏 | 创新过程" 
+                 loading="lazy">
+            <div class="news-tag tag-health">技术</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">罗氏 | 创新过程</h3>
+            <p class="news-summary">世界范围内
+
+# 创新过程
+
+探索罗氏如何将科学研究与前沿科技转化为对患者有益的突破性创新。
+
+### 制药研发过程
+
+人类生物学异常复杂，因此药物研发极具挑战。在整个行业中，这种复杂性导致了非常高的研发失败率。我们坚信，从过往成功及失败中所学习到的经验，凭借深刻的见解所提出的全新科学问题，或许能引导我们有全新发现。
+
+探索药物如何在罗氏诞生
+
+### 诊断研发过程
+
+罗氏认为，为棘手的、目前尚未解决的医疗问题寻找创新解决方案是一家医疗企业的宗旨。我们的员工努力开发那些具有临床差异化的药物和诊断方案，以切实改善患者的健康、生活质量和生存机率。
+
+### 罗氏制药与诊断两大业务版块之间的通力合作
+
+现在，先进的前沿科技和更复杂的分子研究让我们可以更好地了解疾病的根源，为患者制定和调整治疗方案。然而，发现和开发新药和诊断方案仍是一项非常复杂和耗时的工作。
+
+在过去的几年里，我们不断改善公司结构，以充分利用我们制药和诊断两大业务版块之间的协同效用。 [...] 虽然这两大业务版块的研发流程不同，但在共同开展内部项目时，它们会共享研发设施、技术及发现。这是罗氏有别于其他公司的独特优势。诊断工具越来越多地用于药物研究。
+
+最重要的是，密切合作是我们成功实施个体化医疗战略的基础。
+
+## 临床试验
+
+临床试验对于确定新药或新的诊断方法在用于诊断或治疗患者时是否安全有效至关重要。
+
+了解更多, 临床试验
+
+## 发现更多
+
+### 求贤纳才
+
+罗氏是全球领先的生物技术公司之一。欢迎加入罗氏，和我们一起，大放异彩。
+
+### 疾病领域
+
+解决方案
+
+为未被满足的医疗需求寻找创新解决方案是我们工作的核心。我们的创新和研究有助于挽救生命。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                com
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+        </div>
+      </section>
+    
+      <section class="category-section" id="green">
+        <div class="category-header">
+          <div class="category-title">
+            <span class="category-icon">🌱</span>
+            绿色能源
+          </div>
+          <span class="category-count">8 条</span>
+        </div>
+        <div class="news-grid">
+          
+      <article class="news-card" data-category="green">
+        <a href="https://zhuanlan.zhihu.com/p/2119533362561946003" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://pic1.zhimg.com/v2-6ce30e81af8b5d896f56d2fd82cc848b_720w.jpg?source=172ae18b" 
+                 alt="ChinaData 2026 | “数据要素赋能产业绿色低碳创新发展”论坛 - 知乎" 
+                 loading="lazy">
+            <div class="news-tag tag-green">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">ChinaData 2026 | “数据要素赋能产业绿色低碳创新发展”论坛 - 知乎</h3>
+            <p class="news-summary"># ChinaData 2026 / “数据要素赋能产业绿色低碳创新发展”论坛
+CCF
+
+​
+
+围绕碳核算、多源环境数据融合、低碳智能决策与生态数字化监管，汇聚高校、科研院所与产业一线专家，共探数据赋能绿色低碳产业的路径与场景。
+
+第三届CCF中国数据大会将于12月24日—27日在广西南宁荔园山庄举办，大会共设置三十余场分论坛。“数据要素赋能产业绿色低碳创新发展”分论坛将于12月27日上午召开，由广西产研院绿色低碳技术研究所、广西绿色低碳产业技术协会共同主办。本分论坛紧扣数据要素与双碳战略主线，聚焦数据要素驱动下的低碳水务运营、工业软件支撑、能源智能决策、储能材料研发、生态环境精准监管等前沿议题，汇聚高校、科研院所、产业一线专家开展深度研讨，促进产学研协同创新，助力广西绿色低碳产业高质量发展，深化面向东盟的绿色技术交流与合作。
+
+论坛日程安排： [...] 时间：2026年12月27日 9:00—12:00
+|  |  |  |  |
+|---|---|---|---|
+| 序号 | 主题 | 主讲嘉宾 | 单位 |
+| 1 | 主持人致辞 | 杨旭东 | 广西产研院绿色低碳技术研究所 |
+| 2 | 数据驱动的低碳污水处理：从碳排放核算到智慧运营 | 肖立文 | 广西产研院绿色低碳技术研究所 |
+| 3 | 面向未来能源的双碳路径情景推演与AI智能决策虚拟仿真实验 | 谢杨 | 北京航空航天大学经济管理学院 |
+| 4 | 新一代工业软件几何内核发展特征和趋势 | 王伟 | 北京航空航天大学机械工程及自动化学院 |
+| 5 | 高安全高价离子电池的关键材料研究 | 杜楷 | 北京工业大学新能源学院 |
+| 6 | 多源数据融合驱动的生态环境非现场监管与精准执法应用实践 | 朱彩飞 | 讯飞清环（苏州）科技有限公司 | [...] 
+报告主题：碳中和目标下，未来能源系统存在多条演化路径；各路径在成本、速度与风险方面差异显著。以能源统计数据和技术经济参数为基础，构建能源供需与碳排放联动模型，设置延续趋势、加快转型、深度脱碳三类情景，量化各情景的碳排放轨迹、能源结构与成本代价；同时借助人工智能，在投资、技术与政策空间中进行大规模计算，找出能兼顾减排、成本与风险的折中路径。深度脱碳主要依靠电气化替代和风电、光伏规模化发展；技术进步与规模效应本身就是持续的减排动力：装备成本随产量扩大而下降、效率随工艺成熟而提升，低碳技术转向竞争力驱动，构成深度脱碳路径可行的重要支撑，为双碳路径研究提供决策工具。
+
+王伟
+
+北京航空航天大学机械工程及自动化学院副教授</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                zhihu
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="green">
+        <a href="http://jxt.hubei.gov.cn/bmdt/rdjj/202612/t20261224_6153405.shtml" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="http://jxt.hubei.gov.cn/material/2023images/logo3.png" 
+                 alt="年度盘点丨2026工业热点-湖北省经济和信息化厅" 
+                 loading="lazy">
+            <div class="news-tag tag-green">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">年度盘点丨2026工业热点-湖北省经济和信息化厅</h3>
+            <p class="news-summary"># 年度盘点丨2026工业热点
+深化开放合作，丝绸产业迈出新步伐。国际丝绸组织在杭州成立，这是总部设在中国的首个纺织领域国际科技组织，汇聚来自全球20个国家和地区的百余家会员单位。丝绸产业有了更加广阔的交流平台，为深化技术创新、标准建设和产业合作创造有利条件。
+
+历史经典产业既承载中华文明的深厚积淀，也蕴藏转型发展的广阔空间，正以传承创新激发产业活力，让经典更好地融入当代生活。
+
+成色足
+
+工业绿色低碳发展厚植新质底色
+
+用工业固废磷石膏加工生产的包装箱防水、防潮、防蛀虫，还可实现回收降解。
+
+2026年，我国启动国家级零碳工厂建设，一批工业领域降碳新技术加快落地，推动工业领域降碳水平持续提升，绿色生产力持续培育壮大。
+
+今年以来，我国持续完善绿色制造体系，新培育2038家绿色工厂、128家绿色工业园区，绿色工厂累计达8336家，绿色工业园区累计达616家。 [...] 在绿色制造水平持续提升的同时，我国还在加快固碳降碳新技术推广应用。前不久，我国首个海上注碳增气技术示范应用工程——东方1-1气田二氧化碳捕集封存利用项目最后一个大型模块——重达1.7万吨的中心平台从海油工程青岛高端装备制造基地起运，前往南海进行海上安装作业。据介绍，项目投产后每年可在海底地层封存二氧化碳超100万吨，对推动我国海洋能源行业深度降碳具有重要意义。
+
+此外，我国不断培育壮大节能环保、氢能等绿色新兴产业。支持京津冀、大湾区等5个城市群启动氢能综合应用试点，推动氢能应用场景从燃料电池汽车向交通、工业等多领域拓展，加快突破一批关键技术装备，培育形成新的经济增长点。
+
+数据显示，今年前三季度，我国规模以上工业单位增加值能耗同比下降4.3％。“十五五”时期，我国将建设国家级零碳工厂和零碳算力设施500个左右，规上工业单位增加值二氧化碳排放较2025年下降17％以上。
+
+融合深
+
+国家高新区聚力“高”“新”促创新融合
+
+中国星网雄安总部助力新区集聚创新资源，培育数字经济与卫星互联网新赛道。 [...] 新突破
+
+新材料领域自主创新活力迸发
+
+我国自主研发的T1200级超高强度碳纤维于今年3月正式全球首发。
+
+今年以来，我国新材料产业重点领域密集取得原创性成果突破，加速走出实验室、落地应用一线，惠及高端制造、新能源等一批关键产业，成为培育新质生产力的重要引擎。
+
+我国不断增强新材料产业的创新发展能力，取得积极成效：我国自主研发的T1200级超高强度碳纤维全球首发，中国也成为全世界首个实现该级别碳纤维百吨级量产的国家；富锂锰基正极材料、高纯钨单晶等材料制备取得突破并实现产业化应用；高性能钛合金助力载人深潜器、航天飞行器等高端装备走向深海、逐梦蓝天，镁合金、特种钼合金等多项技术成果荣获国家科学技术奖励。
+
+此外，我国多个领域的关键材料接连取得突破。在半导体制造领域，高纯电子级多晶硅实现稳定量产，国内半导体产业链原材料自主保障能力进一步提升；在新能源领域，新型超薄光伏玻璃实现轻薄化升级，厚度比主流产品减少20％，同样一块组件用料更省、分量更轻。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                gov
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="green">
+        <a href="https://www.crntt.com/zh-hans-hk/articles/210000000001367" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://res.crntt.com/pic/202612/8eeabc1a88074857990abe409b537c84_wm0.jpg?size=large" 
+                 alt="2026 中国科技创新惠及世界 - 中国评论新闻" 
+                 loading="lazy">
+            <div class="news-tag tag-green">热点</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">2026 中国科技创新惠及世界 - 中国评论新闻</h3>
+            <p class="news-summary">2026年11月30日5時21分，神舟二十三號載人飛船返回艙在東風着陸場成功着陸。這是航天員穆罕默德·齊尚·阿里安全順利出艙。（新華社資料圖）
+
+中评社北京12月24日电／2026年，新一轮科技革命和产业变革深入发展，中国科技创新不断取得新突破，国际科技合作的广度和深度持续拓展。
+
+据新华社报道，从探索浩瀚宇宙到促进产业升级，从应对自然灾害到保障粮食安全，中国科技创新成果正越来越多跨越国界，赋能千行百业、走进千家万户，为世界共同发展贡献中国智慧和中国力量。
+
+巴基斯坦航天员：期待下一代探索更远的太空
+
+北京时间11月30日5时21分，搭载中国航天员张志远、黎家盈和巴基斯坦航天员穆罕默德·齐尚·阿里的神舟二十三号载人飞船返回舱，在东风着陆场成功着陆，首次中外航天员联合飞行顺利完成。 [...] 泰国环境学者：中国设备极大提升污染源分析效率
+
+“以往完成一次细颗粒物（PM2.5）污染源分析大约需要6个月，如今数小时即可获得结果。”在泰国农业大学教学楼楼顶，一套来自中国的大气环境监测设备昼夜不停地采集空气样本。这是今年4月投入运行的大气环境超级观测站，也是中泰合作推进“曼谷清洁空气”项目的重要成果。
+
+观测站泰方负责人、泰国农业大学教授素叻·博勒表示，中国设备极大提升了分析效率，中国在环境治理、碳减排等方面积累的经验值得泰国借鉴。放眼全球，从偏远地区的低成本清洁电力光伏电站，到助力国际物流绿色转型的智慧港口，再到电动汽车，中国科技创新成果持续助力全球绿色低碳转型。英国“碳简报”网站刊文指出，中国清洁能源技术产品出口已成为推动全球清洁能源转型的关键力量，估计2026年出口产品可帮助境外减少排放总量的近2%。
+
+法国丝路商学院教授埃尔韦·阿祖莱表示，中国科技创新的真正成功之处，体现在对合作伙伴经济社会发展乃至人类发展的贡献上。
+
+贝宁患者：终于又能见到光明 [...] “接受菌草技术培训后，我每天都能从菌草菇种植中获得收入。”在巴布亚新几内亚东高地省戈罗卡市今年8月底举行的农业展销会上，种植户塔拉·戈塔哈带来的干蘑菇和蘑菇酱吸引了不少参观者。受厄尔尼诺事件影响，今年巴新遭遇乾旱，农业生产受到冲击；菌草菇种植耗水量相对较少，助力当地农户应对气候挑战。如今，戈塔哈的产品远销首都莫尔兹比港，还带动当地妇女学习种植技术。
+
+在更广阔的合作图景中，中国创新成果正助力各国提高农业生产能力：在乌兹别克斯坦，中国膜下滴灌等技术帮助当地应对水资源匮乏；在马达加斯加，中国杂交水稻累计推广面积已达9万公顷，同样耕作条件下产量是本地稻的两到三倍；在巴西，中国农业无人机等智能装备正助力农场提高生产效率。
+
+阿根廷共产党国际关系书记马塞洛·罗德里格斯表示，科技进步应当服务于人类发展和社会进步；中国倡导科技发展成果惠及人民、加强国际科技合作，以实际行动引领科技创新真正成为推动人类共同发展的力量。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                crntt
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="green">
+        <a href="https://www.chinaconch.com/wxzx/jtyw/202612/t20261224_83842.html" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.chinaconch.com/wxzx/images/P020251128400566803285.png" 
+                 alt="海螺集团官方网站" 
+                 loading="lazy">
+            <div class="news-tag tag-green">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">海螺集团官方网站</h3>
+            <p class="news-summary">这三条方向落在“一基五业”上：水泥是基座，新材料承担材料替代和节能产品供给，新能源解决能源替代，环保承接废弃物消纳，数字经济提升管理效率，现代服务贸易连接市场。板块分工不同，却指向同一个目标。
+
+五年的投入和成效，可从几组数字看：累计投入节能环保技改资金超200亿元，44家公司获评国家级绿色工厂，50座矿山获评国家级绿色矿山；单位碳排放强度下降4.7%，五年间碳排放总量下降26%，入选中国工业碳达峰“领跑者”企业。
+
+碳排放也第一次被当作资产来管。集团成立建材行业首个碳资产管理公司——中碳公司，建成行业首套“双碳”互联平台，实现数字化管理。过去只在报表附注里出现的数字，如今有了账户、交易和工作台账。
+
+这些工作最终指向集团“为人类创造美好生活空间”的使命。对建材企业来说，它很具体：一扇窗的隔热、一块墙板的甲醛、一栋房子的建造方式。
+
+让能源结构先绿起来
+
+水泥生产是能耗和碳排放的大头，能源结构因此被放在最前面。近五年，集团建成“风光储氢”电站162座，装机规模1200兆瓦，年可发电12亿度，装机容量位居全国水泥行业第一，用电由以外购为主转向自发自用为主。 [...] 绿电要稳定供给，还需储能配套。海螺融华聚焦全钒液流电池，中标中国移动长三角（淮南）数据中心7兆瓦/42兆瓦时储能项目，为国内首个数据中心全钒液流储能项目；宁波海螺新材料的1兆瓦/6兆瓦时储能电站已经投用。
+
+在内蒙古通辽，220千伏海螺储能电站总投资约15亿元，采用磷酸铁锂技术，规模50万千瓦/200万千瓦时，年最大充放电量15亿千瓦时，约占地区市场化电量的4%，每年最多可减少二氧化碳排放约53万吨。这些电量首先供给水泥生产线：窑炉需要稳定供电，风光出力有波动，中间的调节由储能和算法完成；凤阳的光伏玻璃又为新材料、新能源项目配套。
+
+用科技把能耗和排放降下来
+
+技术是降碳的另一条主线。早在2022年中国工业碳达峰论坛上，杨军就提出，把科技创新放在首位，加快碳减排技术攻关，对水泥产业补链延链，创建绿色低碳循环园区。
+
+把能耗降下来，靠的是对生产线的持续改造。集团对水泥窑、磨机逐条实施节能降碳改造，100多条生产线达到一级能耗水平；以替代燃料顶替部分煤炭，燃料替代率超过13%。单项改造看并不起眼，叠加起来就是吨熟料煤耗、电耗的持续下降。 [...] 绿色也延伸到了建筑。海螺新材围绕“好房子”需求，形成系统门窗、生态家居、装配式建筑和光伏建筑一体化产品，系统门窗降噪35分贝以上，无醛建材支持全屋定制、即装即住，200平方米两层房屋3天可拼装，墙面屋顶可以发电。据测算，这些产品每年助力建筑减碳超5000万吨。
+
+围绕新能源汽车和绿色建筑的材料需求，集团整合皖维高新、杉杉科技，汽车级PVB胶片、PVA光学薄膜、锂电负极材料进入节能玻璃和动力电池配套；2026年9月，与奇瑞集团共建的“车用新材料联合实验室”揭牌。
+
+绿色产品也随贸易渠道走向海外。安粮新链在广交会上展出PET环保杯、塑料密封汽水罐等产品，回应全球“减塑”趋势，与中东、欧美客商签约；集团两个海外绿色项目入选工信部2026年金砖国家产业合作案例。
+
+绿色低碳在海螺的产业链上，都能找到对应的技术和项目。
+
+下一个五年 “六零”工厂从样板走向批量
+
+济宁的零外购电工厂，是“六零”目标下第一个跑通的样本。零外购电、零化石能源、零一次资源、零碳、零废弃物、零冗余岗位，六个方向各有技术路径。下一个五年，这套模式要从样板走向批量建设。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                chinaconch
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="green">
+        <a href="https://mwind.in-en.com/html/wind-2473005.shtml" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://picsum.photos/seed/《重庆市2026年可再生能源电力消纳责任权重分解实施方案》公开 .../600/400" 
+                 alt="《重庆市2026年可再生能源电力消纳责任权重分解实施方案》公开 ..." 
+                 loading="lazy">
+            <div class="news-tag tag-green">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">《重庆市2026年可再生能源电力消纳责任权重分解实施方案》公开 ...</h3>
+            <p class="news-summary">文件指出，国家能源主管部门下达2026年全市可再生能源电力总量消纳责任权重最低为36.3%，非水电可再生能源电力消纳责任权重最低为13.0%，均为约束性指标。</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                in-en
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="green">
+        <a href="https://cn.chinadiplomacy.org.cn/2026-12/25/content_118827525.shtml" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://images.china.cn/images1/ch/2019zgwj/img/first/tn1.png" 
+                 alt="亚洲韧性：开放合作的共识与行动_习近平外交思想和新时代中国外交" 
+                 loading="lazy">
+            <div class="news-tag tag-green">新品</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">亚洲韧性：开放合作的共识与行动_习近平外交思想和新时代中国外交</h3>
+            <p class="news-summary">增长韧性与安全脆弱性并存
+
+亚洲经济增长颇具韧性，但增长的成色并不均衡。亚洲开发银行把2026年亚太发展中经济体增速预期上调至5.0%，主要支撑来自强劲内需、政府刺激措施和人工智能相关科技产品出口。世界银行统计，截至2026年4月的12个月内，中国、印度尼西亚、马来西亚、菲律宾、泰国和越南六国人工智能相关商品出口总额达1.4万亿美元；今年前4个月，在马来西亚、菲律宾、泰国和越南，人工智能相关产品占出口增量的比重超过70%。亚洲不再只是“世界工厂”，正成为人工智能硬件、半导体和数字基础设施的重要生产枢纽。但与此同时，相关收益高度集中在少数经济体和少数行业，未来亚洲需要把“生产人工智能”的优势转化为“应用人工智能”的能力，让更多中小企业和普通劳动者共享技术红利。 [...] 最后，要以创新合作培育普惠增长动能，实现更加均衡的发展。亚洲在人工智能、数字经济、新能源、绿色制造等领域已形成较强产业基础，但技术分布、算力设施、人才储备在区域内部差异很大。2026年，APEC通过《2026年APEC数字和人工智能部长声明》，东盟签署《东盟数字经济框架协议》，中国与东盟宣布将2027年定为人工智能合作年，这些安排为区域合作提供了新抓手。下一步，应把合作重点从硬件贸易和基础设施建设，延伸到标准互认、数据治理、人才培养、中小企业应用和伦理安全。将各类涉及基本民生的创新项目落地落实，把亚洲的绿色和数字潜力转化为就业、收入和更均衡的地区发展。 [...] 中国作为亚洲大家庭的一员和负责任大国，始终致力于促进地区和平稳定与发展繁荣。2026年是中国“十五五”开局之年，中国以扩大内需、发展新质生产力、扩大高水平对外开放为地区增长提供有力支撑。“十五五”期间，中国超大规模市场、完整产业体系、绿色低碳转型和数字技术创新，将继续为亚洲国家提供市场、投资和合作机会。中国倡导和平、合作、开放、包容的亚洲价值观，愿意携手亚洲各国，将地区发展韧性转化为更长周期的稳定与繁荣，为动荡的世界注入更多确定性和正能量。
+
+《光明日报》（2026年12月25日 12版）</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                org
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="green">
+        <a href="https://www.bjft.gov.cn/xxfb/ftzcwj/ftzfbwj/202612/t20261224_234063.shtml" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://www.bjft.gov.cn/images/logo_bjft.png" 
+                 alt="北京市丰台区人民政府关于印发《丰台区“十五五”时期现代化产业体系发展规划》的通知-北京市丰台区人民政府网站" 
+                 loading="lazy">
+            <div class="news-tag tag-green">重要</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">北京市丰台区人民政府关于印发《丰台区“十五五”时期现代化产业体系发展规划》的通知-北京市丰台区人民政府网站</h3>
+            <p class="news-summary">各街道办事处、镇政府，区政府各委、办、局，各区属机构：
+
+现将《丰台区“十五五”时期现代化产业体系发展规划》印发给你们，请认真贯彻落实。
+
+北京市丰台区人民政府
+
+2026年12月24日
+
+丰台区“十五五”时期现代化产业体系发展规划
+
+为落实首都城市战略定位、提升区域核心竞争力，加快构建具有丰台特色的现代化产业体系，根据《北京市丰台区国民经济和社会发展第十五个五年规划纲要》，制定本规划。
+
+一、总体要求
+
+坚持以习近平新时代中国特色社会主义思想为指导，深入贯彻落实党的二十大和二十届历次全会精神，完整准确全面贯彻新发展理念，全面落实北京（京津冀）国际科技创新中心建设等工作要求，立足“四区一枢纽”功能定位，锚定“三化五区”发展蓝图，加速产业智能化、绿色化、融合化发展，大力推动科技创新和产业创新深度融合，全面增强产业体系活力效能，有力支撑区域经济规模扩大、动能提升、结构优化。 [...] 聚力攻坚脑机接口产业。高标准打造国际脑科学与脑健康创新公园，支持天坛医院脑机接口临床与转化平台、脑创新中心、脑算力中心等创新功能载体建设。瞄准脑科学和类脑智能科技前沿，聚焦脑认知机理、脑疾病干预诊疗、类脑计算、脑机融合等核心领域，推动脑机接口核心器件设计与可靠性测试公共服务平台落地，构建“基础研究—技术攻关—临床转化—产业落地”全链条发展体系，实现脑科学与脑健康领域科技创新与产业培育一体化突破。
+
+科学发展智慧绿能产业。重点发展氢能、新型储能、碳捕集利用与封存（CCUS）等赛道，加快新型能源系统建设。支持液氢“制储运加用”技术产品研发、场景适配，推动在交通、工业等领域综合运用。支持多技术路线新型储能产品开发和示范推广。鼓励低成本碳捕集、大规模化高值化碳利用技术研发攻关和输出。
+
+创新发展“AI+材料”研发产业。搭建新材料人工智能研发服务平台，建设智能“黑灯实验室”，争取国家重大专项落地，探索发展新材料研发合同研究组织（CRO）模式，打造特色引领的“AI+材料”研发产业，拓展应用示范场景。
+
+三、强化产业体系的辐射引领力 [...] （二）以绿色化赋能产业提质
+
+激活绿色创新动能，建设一批绿色低碳创新平台，支持新能源开发利用、污染物治理等技术研发应用。推动传统产业绿色转型，培育生态环保、资源循环利用等绿色产业，布局新型储能等前沿赛道。加快环境、社会和治理ESG服务生态试点建设，集聚一批环境、社会和治理ESG评级、鉴证等专业服务机构。探索生态资源价值转化新路径，以生态系统调节服务价值（GEP-R）核算为抓手，推进特定地域单元生态产品价值（VEP）项目。推动绿色转型与数智转型双向耦合，推进算力、数据中心等新型基础设施节能降碳改造，实施配电网智能化改造，以“源网荷储”协同推动多元低碳能源体系建设。推进重点园区绿色化、低碳化建设，大力发展循环经济，探索打造特色“零碳园区”。
+
+（三）以融合化激发产业动能</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                gov
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+      <article class="news-card" data-category="green">
+        <a href="https://www.pudong.gov.cn/023003004/20261224/838122.html" target="_blank" rel="noopener noreferrer" class="news-link">
+          <div class="news-image">
+            <img src="https://picsum.photos/seed/开展数据赋能服务业扩能提质行动的通知/600/400" 
+                 alt="开展数据赋能服务业扩能提质行动的通知" 
+                 loading="lazy">
+            <div class="news-tag tag-green">技术</div>
+          </div>
+          <div class="news-content">
+            <h3 class="news-title">开展数据赋能服务业扩能提质行动的通知</h3>
+            <p class="news-summary">（五）促进节能环保服务数字化绿色化协同。加快完善国家温室气体排放因子、产品碳足迹因子数据库，探索利用数智工具开展碳排放和碳足迹核算、供应链碳</p>
+            <div class="news-meta">
+              <span class="news-source">
+                <span>📰</span>
+                gov
+              </span>
+              <span class="news-time">
+                <span>⏰</span>
+                0分钟前
+              </span>
+            </div>
+          </div>
+        </a>
+      </article>
+    
+        </div>
+      </section>
+    
+      </div>
+    </div>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <div class="footer-brand">
+            <div class="logo">📰</div>
+            <span class="logo-text">每日日报</span>
+          </div>
+          <p class="footer-desc">
+            自动化资讯聚合平台，每日为你收集各领域最新动态，让你轻松掌握行业趋势。
+          </p>
+        </div>
+        
+        <div class="footer-section">
+          <h4>快速导航</h4>
+          <ul class="footer-links">
+            <li><a href="./">今日日报</a></li>
+            <li><a href="./archive/">历史存档</a></li>
+            <li><a href="#">关于我们</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>关注领域</h4>
+          <ul class="footer-links">
+            <li><a href="#ai">🤖 人工智能</a></li><li><a href="#tech">🔬 科技前沿</a></li><li><a href="#business">💼 商业动态</a></li><li><a href="#web3">⛓️ Web3</a></li><li><a href="#health">🏥 医疗健康</a></li><li><a href="#green">🌱 绿色能源</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-section">
+          <h4>订阅更新</h4>
+          <p class="footer-desc">每天第一时间获取最新资讯</p>
+          <form class="subscribe-form">
+            <input type="email" placeholder="输入邮箱地址" class="subscribe-input">
+            <button type="submit" class="btn btn-primary">订阅</button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 每日日报. All rights reserved. 更新时间: 2026/12/25 03:56:30</p>
+        <div class="footer-links">
+          <a href="#">隐私政策</a>
+          <a href="#">使用条款</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 日报汇总弹窗 -->
+  <div class="modal" id="summaryModal">
+    <div class="modal-overlay" onclick="closeSummary()"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h2>📋 今日日报汇总</h2>
+        <button class="modal-close" onclick="closeSummary()">✕</button>
+      </div>
+      <div class="modal-body" id="summaryContent">
+        <!-- 汇总内容将通过JS动态加载 -->
+        <div class="summary-loading">加载中...</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>
